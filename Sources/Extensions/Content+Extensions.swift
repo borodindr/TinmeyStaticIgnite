@@ -1,0 +1,15 @@
+//
+//  Content+Extensions.swift
+//  IgniteStarter
+//
+//  Created by Dmitry Borodin on 1/6/25.
+//
+
+import Ignite
+
+extension Content {
+    var index: Int {
+        guard let indexString = metadata["index"] as? String else { return 0 }
+        return Int(indexString) ?? 0
+    }
+}
