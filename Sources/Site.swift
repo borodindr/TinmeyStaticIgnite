@@ -15,21 +15,25 @@ struct IgniteWebsite {
 }
 
 struct TinmeySite: Site {
+    var author = "Katya Tinmey"
     var name = "Katya Tinmey"
     var titleSuffix = " – Tinmey" // <<< Review
     var url = URL(static: "https://www.tinmey.com")
-    var author = "Katya Tinmey"
+    var favicon: URL? = URL(static: "images/favicon.svg")
     var homePage = HomePage()
 //    var layout = SiteLayout()
     var layout: some Layout {
         SiteLayout()
     }
-    var contentLayouts: [any ContentLayout] {
-        ProjectLayout()
-    }
     var staticLayouts: [any StaticLayout] {
         ProjectsPage()
+        AboutPage()
     }
     var darkTheme: (any Theme)? = nil //SiteTheme()
     var lightTheme: (any Theme)? = SiteTheme()
 }
+
+/*
+ Site name?
+ 
+ */

@@ -12,22 +12,18 @@ struct Footer: HTML {
         Group {
             Text("Designed with care by me.")
                 .margin(.bottom, 0)
-            Text {
-                "And brought to life by "
-                Link("Dmitry Borodin", target: URL(static: "https://www.dmitry-borodin.com"))
-                "."
-            }
-            Text {
-                "Let’s connect: "
-                Link("LinkedIn", target: URL(static: "https://www.dmitry-borodin.com"))
-                " | "
-                Link("Email", target: URL(static: "https://www.dmitry-borodin.com"))
-            }
+            Text(markdown:
+                "And brought to life by [Dmitry Borodin](https://www.dmitry-borodin.com)."
+            )
+            Text(markdown:
+                "Let’s connect: [LinkedIn](https://www.linkedin.com/in/katyatinmey/) | [Email](mailto:katya@tinmey.com)"
+            )
             .font(.title5)
         }
         .horizontalAlignment(.center)
         .margin(.vertical, 40)
         .class("footer")
+
         Group {}
             .frame(height: 24)
             .gradientBackground(

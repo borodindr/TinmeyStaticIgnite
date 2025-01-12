@@ -1,8 +1,9 @@
 ---
 author: Robbie Waisman
-date: 2021-01-01 12:00
+year: 2021
 tags: illustration, cover design
 genre: Non-fiction
-image: /images/book-covers/travel-converter/01-boy-from-buchenwald.jpg
+image: /images/book-covers/01-boy-from-buchenwald.jpg
+index: 1
 ---
 # Boy from Buchenwald

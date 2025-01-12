@@ -1,8 +1,9 @@
 ---
 author: Menna Van Praag
-date: 2020-01-01 12:00
+year: 2020
 tags: cover design
 genre: YA Novel
-image: /images/book-covers/travel-converter/14-sisters-grimm.jpg
+image: /images/book-covers/14-sisters-grimm.jpg
+index: 14
 ---
 # Sisters Grimm

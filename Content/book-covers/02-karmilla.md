@@ -1,8 +1,9 @@
 ---
 author: Sheridan Le Fanu
-date: 2022-01-01 12:00
+year: 2022
 tags: cover design
 genre: YA Gothic
-image: /images/book-covers/travel-converter/02-karmilla.jpg
+image: /images/book-covers/02-karmilla.jpg
+index: 2
 ---
 # Karmilla

@@ -1,8 +1,9 @@
 ---
 author: Terry Pratchett
-date: 2021-01-01 12:00
+year: 2021
 tags: illustration, cover design
 genre: YA Fantasy
-image: /images/book-covers/travel-converter/11-witches-abroad.jpg
+image: /images/book-covers/11-witches-abroad.jpg
+index: 11
 ---
 # Witches Abroad

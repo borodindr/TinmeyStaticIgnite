@@ -1,8 +1,9 @@
 ---
 author: Anna Sasht & Helga Vojik
-date: 2022-01-01 12:00
+year: 2022
 tags: cover design
 genre: YA Fantasy
-image: /images/book-covers/travel-converter/08-ring-of-time.jpg
+image: /images/book-covers/08-ring-of-time.jpg
+index: 8
 ---
 # Ring of Times

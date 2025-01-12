@@ -1,8 +1,9 @@
 ---
 author: Richelle Mead
-date: 2022-01-01 12:00
+year: 2022
 tags: cover design
 genre: YA Fantasy
-image: /images/book-covers/travel-converter/24-blood-promise.jpg
+image: /images/book-covers/24-blood-promise.jpg
+index: 24
 ---
 # Vampire Academy: Blood Promise

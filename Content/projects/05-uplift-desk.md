@@ -1,7 +1,8 @@
 ---
 author: Katya Tinmey
 description: Website navigation menu design
-date: 2024-01-01 12:00
+subtitle: Website navigation menu design
+year: 2024
 tags: web design
 published: true
 image: /images/projects/uplift-desk/00-uplift-desk.jpeg

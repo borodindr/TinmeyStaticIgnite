@@ -1,8 +1,9 @@
 ---
 author: Richelle Mead
-date: 2023-01-01 12:00
+year: 2023
 tags: cover design
 genre: YA Fantasy
-image: /images/book-covers/travel-converter/26-last-sacrifice.jpg
+image: /images/book-covers/26-last-sacrifice.jpg
+index: 26
 ---
 # Vampire Academy: Last Sacrifice

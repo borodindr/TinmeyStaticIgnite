@@ -1,6 +1,6 @@
-/*body {*/
-/*    font-family: "DM Sans", Helvetica, Arial, sans-serif;*/
-/*}*/
+:root {
+    --carousel-buttons-spacing: 12px;
+}
 
 h1 {
     font-size: 48px;
@@ -38,11 +38,138 @@ p {
     line-height: 26px;
 }
 
+li {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+}
+
 a {
     color: #000;
     text-decoration: none;
 }
 
+.nav-button-dot {
+    height: 8px;
+    width: 8px;
+    display: inline-block;
+    position: absolute;
+    bottom: auto;
+    left: -6px;
+    background-color: black;
+    border-radius: 50%;
+    
+    @media (min-width: 768px) {
+        bottom: -6px;
+        left: auto;
+    }
+}
+
+.project-content a {
+    text-decoration: underline;
+}
+
+.process-card {
+    min-width: 100%;
+    
+    @media (min-width: 576px) {
+        min-width: 300px;
+    }
+}
+
 .footer a {
     text-decoration: underline;
 }
+
+.f-carousel {
+    --f-carousel-slide-width: 90%;
+}
+
+@media (min-width: 768px) {
+    .f-carousel {
+        --f-carousel-slide-width: calc(100% / 3);
+    }
+}
+
+.carousel-container {
+    margin-left: auto;
+    margin-right: auto;
+    
+    @media (min-width: 2400px) {
+        max-width: 2400px;
+    }
+}
+
+.carousel-image {
+    @media (min-width: 768px) {
+        height: 550px;
+    }
+}
+
+.is-horizontal .f-carousel__nav .f-button.is-prev,.is-horizontal .f-carousel__nav .f-button.is-next,.is-horizontal .fancybox__nav .f-button.is-prev,.is-horizontal .fancybox__nav .f-button.is-next {
+    top: -102px;
+}
+
+/*.f-button {*/
+/*    padding: 10px*/
+/*}*/
+
+#myCarousel {
+/*    --f-carousel-slide-width: 90%;*/
+    --f-carousel-slide-width: calc(100% / 2);
+    --f-carousel-slide-height: auto;
+    --f-carousel-spacing: 40px;
+    
+    --f-button-width: 44px;
+    --f-button-height: 44px;
+    --f-button-svg-width: 20px;
+    --f-button-svg-height: 20px;
+    --f-button-svg-stroke-width: 2.5;
+    --f-button-next-pos: calc(100vw / 2 - 44px - (var(--carousel-buttons-spacing) / 2));
+    --f-button-prev-pos: calc(100vw / 2 - 44px - 6px);
+    
+    
+    --f-button-color: black;
+    --f-button-border-radius: 50%;
+    
+    
+    --f-button-border: 1px solid;
+    
+    --f-carousel-dot-color: black;
+/*    --f-button-border-radius: 50%;*/
+/*    --f-button-bg: #fff4;*/
+/*    --f-button-hover-bg: #fff;*/
+    max-width: var(--work-width-large);
+    margin-bottom: var(--f-carousel-dots-height);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (min-width: 768px) {
+    #myCarousel {
+/*        --f-carousel-slide-width: calc(100% / 4);*/
+        --f-carousel-slide-width: auto;
+        --f-carousel-slide-height: 710px;
+        
+    }
+}
+
+/*
+ .container {
+     @media (min-width: 576px) {
+         max-width: var(--theme-container-sm, 540px);
+     }
+     @media (min-width: 768px) {
+         max-width: var(--theme-container-md, 720px);
+     }
+     @media (min-width: 992px) {
+         max-width: var(--theme-container-lg, 960px);
+     }
+     @media (min-width: 1200px) {
+         max-width: var(--theme-container-xl, 1140px);
+     }
+     @media (min-width: 1400px) {
+         max-width: var(--theme-container-xxl, 1320px);
+     }
+ }
+ */

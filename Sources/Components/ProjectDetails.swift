@@ -7,16 +7,23 @@
 
 import Ignite
 
-struct ProjectPage: HTML {
+struct ProjectDetails: HTML {
+    @Environment(\.allContent) var allContent
     var page: Page
+    var description: String {
+        let content = allContent.first {
+            page.url.absoluteString.contains($0.path)
+        }
+        return content?.metadata["subtitle"] as! String
+    }
     
     var body: some HTML {
-        gradientContainer {
+        GradientContainer {
             Group {
                 Text(page.title)
                     .margin(.bottom, 48)
                     .font(.title1)
-                Text(page.description)
+                Text(description)
                     .font(.bodyExtraLarge)
             }
             .horizontalAlignment(.center)
@@ -25,6 +32,8 @@ struct ProjectPage: HTML {
         .margin(.bottom, 80)
         Group(page.body)
             .frame(maxWidth: 900)
+            .padding(.horizontal, 12)
+            .class("project-content")
     }
 
     func gradientContainer(content: () -> some HTML) -> some HTML {
@@ -35,6 +44,5 @@ struct ProjectPage: HTML {
         .gradientBackground(
             .linear(colors: [.peach, .sky, .olive], startPoint: .top, endPoint: .center)
         )
-//        .padding(.top, 80)
     }
 }

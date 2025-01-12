@@ -1,8 +1,9 @@
 ---
 author: Darina Strelchenko
-date: 2021-01-01 12:00
+year: 2021
 tags: illustration, cover design
 genre: YA Fantasy
-image: /images/book-covers/travel-converter/05-lands-of-seven-names.jpg
+image: /images/book-covers/05-lands-of-seven-names.jpg
+index: 5
 ---
 # Land of Seven Names

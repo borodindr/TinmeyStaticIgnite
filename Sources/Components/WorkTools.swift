@@ -7,11 +7,31 @@
 
 import Ignite
 
-struct WorkTool: HTML, BlockHTML {
+struct WorkTools: HTML, BlockHTML {
     var columnWidth: ColumnWidth = .automatic
-    var tool: ToolType
     
     var body: some HTML {
+        Group {
+            Text("Tools I use for my daily work")
+                .font(.title2)
+
+            Section {
+                workTool(.figma)
+                workTool(.xd)
+                workTool(.illustrator)
+                workTool(.photoshop)
+                workTool(.inDesign)
+                workTool(.proCreate)
+            }
+            .margin(.top, 24)
+        }
+        .horizontalAlignment(.center)
+        .background(.white.opacity(0.4))
+        .cornerRadius(25)
+        .padding(50)
+    }
+
+    func workTool(_ tool: ToolType) -> some HTML {
         Group {
             Image(tool.imagePath, description: "\(tool.name) icon")
                 .resizable()

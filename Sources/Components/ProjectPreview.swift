@@ -31,7 +31,7 @@ struct ProjectPreview: HTML, BlockHTML {
                 .margin(.bottom, 16)
                 .padding(0)
             
-            Text(content.date.formatted(Date.FormatStyle().year()))
+            Text(content.year)
                 .font(.title5)
                 .foregroundStyle(.olive)
                 .margin(.bottom, 4)

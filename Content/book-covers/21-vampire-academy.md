@@ -1,8 +1,9 @@
 ---
 author: Richelle Mead
-date: 2020-01-01 12:00
+year: 2020
 tags: cover design
 genre: YA Fantasy
-image: /images/book-covers/travel-converter/21-vampire-academy.jpg
+image: /images/book-covers/21-vampire-academy.jpg
+index: 21
 ---
 # Vampire Academy

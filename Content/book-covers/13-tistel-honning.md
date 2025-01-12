@@ -1,8 +1,9 @@
 ---
 author: Sarah Paborn
-date: 2022-01-01 12:00
+year: 2022
 tags: cover design
 genre: Novel
-image: /images/book-covers/travel-converter/13-tistel-honning.jpg
+image: /images/book-covers/13-tistel-honning.jpg
+index: 13
 ---
 # Tistel Honning

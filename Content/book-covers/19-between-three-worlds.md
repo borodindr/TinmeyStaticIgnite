@@ -1,8 +1,9 @@
 ---
 author: Anna Fishman
-date: 2021-01-01 12:00
+year: 2021
 tags: cover design
 genre: YA Fantasy
-image: /images/book-covers/travel-converter/19-between-three-worlds.jpg
+image: /images/book-covers/19-between-three-worlds.jpg
+index: 19
 ---
 # Between Three Worlds

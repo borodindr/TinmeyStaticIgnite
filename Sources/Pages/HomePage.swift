@@ -6,17 +6,22 @@ struct HomePage: StaticLayout {
     var path = "/"
 
     var body: some HTML {
-        gradientContainer {
+        GradientContainer {
             Group {
                 titleText
                 descriptionText
                 ctaButtons
             }
             .horizontalAlignment(.center)
+            .padding(.top, 80)
         }
         
-        fillContainer {
-            workTools
+        FillContainer {
+            Group {
+                WorkTools()
+            }
+            .padding(.top, 80)
+            .padding(.bottom, 100)
         }
         
         ProjectsList(limit: 4)
@@ -26,17 +31,6 @@ struct HomePage: StaticLayout {
 //        fontExamples
 //            .margin(.top, 200)
         // <<< END
-    }
-
-    func gradientContainer(content: () -> some HTML) -> some HTML {
-        Group {
-            content()
-                .class("container")
-        }
-        .gradientBackground(
-            .linear(colors: [.peach, .sky, .olive], startPoint: .top, endPoint: .center)
-        )
-        .padding(.top, 80)
     }
 
     func fillContainer(content: () -> some HTML) -> some HTML {
@@ -75,26 +69,26 @@ struct HomePage: StaticLayout {
         .margin(.top, 80)
     }
 
-    var workTools: some HTML {
-        Group {
-            Text("Tools I use for my daily work")
-                .font(.title2)
-
-            Section {
-                WorkTool(tool: .figma)
-                WorkTool(tool: .xd)
-                WorkTool(tool: .illustrator)
-                WorkTool(tool: .photoshop)
-                WorkTool(tool: .inDesign)
-                WorkTool(tool: .proCreate)
-            }
-            .margin(.top, 24)
-        }
-        .horizontalAlignment(.center)
-        .background(.white.opacity(0.4))
-        .cornerRadius(25)
-        .padding(50)
-    }
+//    var workTools: some HTML {
+//        Group {
+//            Text("Tools I use for my daily work")
+//                .font(.title2)
+//
+//            Section {
+//                WorkTools(tool: .figma)
+//                WorkTools(tool: .xd)
+//                WorkTools(tool: .illustrator)
+//                WorkTools(tool: .photoshop)
+//                WorkTools(tool: .inDesign)
+//                WorkTools(tool: .proCreate)
+//            }
+//            .margin(.top, 24)
+//        }
+//        .horizontalAlignment(.center)
+//        .background(.white.opacity(0.4))
+//        .cornerRadius(25)
+//        .padding(50)
+//    }
 }
 
 extension HomePage {

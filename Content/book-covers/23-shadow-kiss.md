@@ -1,8 +1,9 @@
 ---
 author: Richelle Mead
-date: 2021-01-01 12:00
+year: 2021
 tags: cover design
 genre: YA Fantasy
-image: /images/book-covers/travel-converter/23-shadow-kiss.jpg
+image: /images/book-covers/23-shadow-kiss.jpg
+index: 23
 ---
 # Vampire Academy: Shadow Kiss

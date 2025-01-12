@@ -17,18 +17,25 @@ struct ProjectsList: HTML {
     
     var body: some HTML {
         Group {
-            titleText
-            subtitleText
-            expertiseList
-            if limit != nil {
-                ctaHeader
-                ctaButton
+            Group {
+                titleText
+                subtitleText
+                expertiseList
+                if limit != nil {
+                    ctaHeader
+                    ctaButton
+                }
+                projectsList
+                if limit != nil {
+                    seeMoreButton
+                }
             }
-            list
+            .horizontalAlignment(.center)
+            .margin(.top, 64)
+            .class("container")
+            
+            coversCarousel
         }
-        .horizontalAlignment(.center)
-        .margin(.top, 64)
-        .class("container")
     }
 
     var titleText: some HTML {
@@ -81,27 +88,29 @@ struct ProjectsList: HTML {
             .margin(.top, 40)
     }
     
-    var list: some HTML {
+    var projectsList: some HTML {
         Group {
-            ForEach(contents) {
+            ForEach(projects) {
                 ProjectPreview(content: $0)
-//                    .width(6)
-//                    .style("flex-grow: 1")
-//                    .style("flex-shrink: 0")
-//                    .style("flex-basis: 20%")
             }
         }
         .style("display: flex")
         .style("flex-wrap: wrap")
         .style("flex-direction: row")
         .style("gap: 32px 100px")
-//        .style("--bs-gutter-x: 100px")
-//        .style("--bs-gutter-y: 32px")
-        .attributes(attributes)
         .margin(.top, 80)
     }
 
-    var contents: [Content] {
+    var seeMoreButton: some HTML {
+        CTAButton("See more", target: "", style: .secondary)
+            .frame(maxWidth: 220)
+            .margin(.top, 32)
+    }
+
+    var coversCarousel: some HTML {
+        CoversCarousel(covers: covers)
+    }
+    var projects: [Content] {
         let projectsContents = allContent
             .filter { $0.type == "projects" }
             .sorted {
@@ -112,6 +121,14 @@ struct ProjectsList: HTML {
         } else {
             projectsContents
         }
+    }
+
+    var covers: [Content] {
+        allContent
+            .filter { $0.type == "book-covers" }
+            .sorted {
+                $0.index < $1.index
+            }
     }
 
     var expertise: [String] {

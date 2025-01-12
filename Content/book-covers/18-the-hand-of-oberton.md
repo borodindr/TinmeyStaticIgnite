@@ -1,8 +1,9 @@
 ---
 author: Roger Zalazny
-date: 2020-01-01 12:00
+year: 2020
 tags: cover design
 genre: Sci-Fi
-image: /images/book-covers/travel-converter/18-the-hand-of-oberton.jpg
+image: /images/book-covers/18-the-hand-of-oberton.jpg
+index: 18
 ---
 # The Hand of Oberton

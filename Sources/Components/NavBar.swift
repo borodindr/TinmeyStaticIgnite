@@ -11,12 +11,13 @@ struct NavBar: HTML {
             NavigationBar {
                 NavLink(target: HomePage(), context: context)
                 NavLink(target: ProjectsPage(), context: context)
-                NavLink("About", target: "", isSelected: false)
+                NavLink(target: AboutPage(), context: context)
                 NavLink("Let's chat", target: "", isSelected: false)
             } logo: {
                 Text("KATYA TINMEY")
                     .fontWeight(.black)
                     .font(.title4)
+                    .margin(.vertical, 27)
             }
             .navigationItemAlignment(.trailing)
             .position(.fixedTop)
@@ -79,13 +80,7 @@ struct NavLink: HTML, NavigationItem {
             Group {
                 textElement
                 Span()
-                    .style("height: 8px")
-                    .style("width: 8px")
-                    .style("display: inline-block")
-                    .style("position: absolute")
-                    .style("bottom: -6px")
-                    .background(.black)
-                    .cornerRadius("50%")
+                    .class("nav-button-dot")
             }
             .style("display: inline-flex")
             .style("flex-direction: column")

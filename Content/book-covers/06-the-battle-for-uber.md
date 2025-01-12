@@ -1,8 +1,9 @@
 ---
 author: Mike Isaac
-date: 2020-01-01 12:00
+year: 2020
 tags: cover design
 genre: Non-fiction
-image: /images/book-covers/travel-converter/06-the-battle-for-uber.jpg
+image: /images/book-covers/06-the-battle-for-uber.jpg
+index: 6
 ---
 # Super Pumped. The battle for UBER

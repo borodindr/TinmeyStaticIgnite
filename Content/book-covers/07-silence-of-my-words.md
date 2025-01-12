@@ -1,8 +1,9 @@
 ---
 author: Ava Rid
-date: 2020-01-01 12:00
+year: 2020
 tags: illustration, cover design
 genre: YA Fantasy
-image: /images/book-covers/travel-converter/07-silence-of-my-words.jpg
+image: /images/book-covers/07-silence-of-my-words.jpg
+index: 7
 ---
 # Silence of My Words

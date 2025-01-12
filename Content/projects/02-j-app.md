@@ -1,15 +1,13 @@
 ---
-author: Katya Tinmey
 description: A Japanese restaurant mobile (iOS) app
-date: 2023-01-01 12:00
-tags: mobile design
-published: true
+subtitle: A Japanese restaurant mobile (iOS) app
+year: 2023
+tags: UI/UX
 image: /images/projects/j-app/00-j-app.jpg
-layout: ProjectLayout
 path: /projects/j-app
 index: 1
 ---
-# J-App
+# J•App
 
 ## About the project
 
@@ -63,7 +61,7 @@ To start getting an idea of who J•App users are, I used everything that I have
 
 After market and user research, I started to define project goals to get a clear understanding of what J•App is trying to achieve and where the business and user goals align to provide a right solution for the users’ problems.
 
-![High fidelity](/images/projects/j-app/07-.jpg)
+![High fidelity](/images/projects/j-app/07-j-app-defining.jpg)
 
 ![High fidelity](/images/projects/j-app/08-j-app-defining.jpg)
 
@@ -109,8 +107,6 @@ Overall, the testing showed positive results, but there were distinct areas wher
 After making the revisions to my design to improve it’s usability, I now wanted to think about how I would convey J•App brand visually.  J•App’s branding reflects the attributes: Welcoming, Simple and Modern and I worked on setting the visual direction of it’s branding to convey its unique identity.
 
 ![High fidelity](/images/projects/j-app/15-j-app-ui.jpg)
-
-![High fidelity](/images/projects/j-app/16-j-app-ui.jpg)
 
 #### 11. High-Fidelity Designs
 

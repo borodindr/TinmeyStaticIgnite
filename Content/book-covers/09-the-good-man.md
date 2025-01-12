@@ -1,8 +1,9 @@
 ---
 author: Max Maximov
-date: 2020-01-01 12:00
+year: 2020
 tags: illustration, cover design
 genre: Sci-Fi
-image: /images/book-covers/travel-converter/09-the-good-man.jpg
+image: /images/book-covers/09-the-good-man.jpg
+index: 9
 ---
 # The Good Man

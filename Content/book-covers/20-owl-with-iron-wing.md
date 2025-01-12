@@ -1,8 +1,9 @@
 ---
 author: Ana Mirovich
-date: 2020-01-01 12:00
+year: 2020
 tags: cover design
 genre: YA Fantasy
-image: /images/book-covers/travel-converter/20-owl-with-iron-wing.jpg
+image: /images/book-covers/20-owl-with-iron-wing.jpg
+index: 20
 ---
 # Owl with Iron Wing

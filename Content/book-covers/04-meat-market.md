@@ -1,8 +1,9 @@
 ---
 author: Juno Dawson
-date: 2021-01-01 12:00
+year: 2021
 tags: illustration, cover design
 genre: YA Novel
-image: /images/book-covers/travel-converter/04-meat-market.jpg
+image: /images/book-covers/04-meat-market.jpg
+index: 4
 ---
 # Meat Market

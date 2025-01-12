@@ -12,4 +12,16 @@ extension Content {
         guard let indexString = metadata["index"] as? String else { return 0 }
         return Int(indexString) ?? 0
     }
+
+    var year: String {
+        metadata["year"] as! String
+    }
+
+    var genre: String {
+        metadata["genre"] as! String
+    }
+    
+    var author: String {
+        metadata["author"] as! String
+    }
 }

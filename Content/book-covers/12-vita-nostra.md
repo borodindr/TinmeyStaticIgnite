@@ -1,8 +1,9 @@
 ---
 author: Marina & Sergey Dyachenko
-date: 2022-01-01 12:00
+year: 2022
 tags: cover design
 genre: Sci-Fi
-image: /images/book-covers/travel-converter/12-vita-nostra.jpg
+image: /images/book-covers/12-vita-nostra.jpg
+index: 12
 ---
 # Vita Nostra
