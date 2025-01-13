@@ -15,12 +15,13 @@ struct GradientContainer<Content: HTML>: HTML {
     }
     
     var body: some HTML {
-        Group {
+        Section {
             content
                 .class("container")
         }
         .gradientBackground(
             .linear(colors: [.peach, .sky, .olive], startPoint: .top, endPoint: .center)
         )
+        .ignorePageGutters()
     }
 }

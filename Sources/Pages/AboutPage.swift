@@ -10,10 +10,13 @@ import Ignite
 struct AboutPage: StaticLayout {
     var title: String = "About"
     var path: String = "/about"
+//    var description: String {
+//        "This is About page"
+//    }
 
     var body: some HTML {
         GradientContainer {
-            Group {
+            Section {
                 Text("How I Got Here and What I Stand For")
                     .margin(.bottom, 48)
                     .font(.title1)
@@ -25,7 +28,7 @@ struct AboutPage: StaticLayout {
         }
         .margin(.bottom, 100)
         
-        Group {
+        Section {
             Image("/images/about/about-me.jpg", description: "Photo of Katya Tinmey")
 //                .resizable()
                 .frame(maxHeight: 390)
@@ -69,7 +72,7 @@ struct AboutPage: StaticLayout {
         .margin(.bottom, 140)
         
         FillContainer {
-            Group {
+            Section {
                 WorkTools()
             }
             .padding(.top, 100)
@@ -77,8 +80,8 @@ struct AboutPage: StaticLayout {
         }
         
         FillContainer {
-            Group {
-                Group {
+            Section {
+                Section {
                     Text("My Process")
                         .margin(.bottom, 48)
                         .font(.title2)
@@ -95,7 +98,7 @@ struct AboutPage: StaticLayout {
     }
 
     var cardsList: some HTML {
-        Group {
+        Section {
             ForEach(cards) {
                 cardView($0)
             }
@@ -103,26 +106,31 @@ struct AboutPage: StaticLayout {
         .style("display: flex")
         .style("flex-wrap: wrap")
         .style("flex-direction: row")
+        .style("justify-content: center")
+        .style("align-items: flex-start")
         .style("gap: 24px")
         .margin(.top, 80)
     }
     
     func cardView(_ card: Card) -> some HTML {
-        Group {
-            Text(card.number)
-                .font(.title3)
-                .foregroundStyle(.olive)
-                .margin(.bottom, 16)
-                .padding(0)
-            
-            Text(card.title)
-                .font(.title3)
-                .margin(.bottom, 4)
-            
-            Text(card.subtitle)
-                .margin(.bottom, 4)
+        Section {
+            Section {
+                Text(card.number)
+                    .font(.title3)
+                    .foregroundStyle(.olive)
+                    .margin(.bottom, 16)
+                    .padding(0)
+                
+                Text(card.title)
+                    .font(.title3)
+                    .margin(.bottom, 4)
+                
+                Text(card.subtitle)
+                    .margin(.bottom, 4)
+            }
+            .horizontalAlignment(.leading)
+            .frame(alignment: .top)
         }
-        .horizontalAlignment(.leading)
         .background(.white)
         .cornerRadius(10)
         .padding(16)
@@ -131,10 +139,9 @@ struct AboutPage: StaticLayout {
         .style("flex-grow: 1")
         .style("flex-shrink: 0")
         .style("flex-basis: 30%")
-        .style("display: flex")
+//        .style("display: flex")
         .style("flex-direction: column")
-        .style("justify-content: center")
-        .style("align-items: flex-start")
+        
     }
 
     var cards: [Card] {

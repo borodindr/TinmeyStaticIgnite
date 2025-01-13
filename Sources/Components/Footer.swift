@@ -9,7 +9,7 @@ import Ignite
 
 struct Footer: HTML {
     var body: some HTML {
-        Group {
+        Section {
             Text("Designed with care by me.")
                 .margin(.bottom, 0)
             Text(markdown:
@@ -24,7 +24,7 @@ struct Footer: HTML {
         .margin(.vertical, 40)
         .class("footer")
 
-        Group {}
+        Section {}
             .frame(height: 24)
             .gradientBackground(
                 .linear(colors: [.peach, .sky, .olive], startPoint: .leading, endPoint: .trailing)

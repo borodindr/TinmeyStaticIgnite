@@ -8,7 +8,7 @@
 import Ignite
 
 struct ProjectsList: HTML {
-    @Environment(\.allContent) var allContent
+    @Environment(\.content) var content
     var limit: Int?
     
     init(limit: Int? = nil) {
@@ -16,8 +16,8 @@ struct ProjectsList: HTML {
     }
     
     var body: some HTML {
-        Group {
-            Group {
+        Section {
+            Section {
                 titleText
                 subtitleText
                 expertiseList
@@ -50,7 +50,7 @@ struct ProjectsList: HTML {
     }
 
     var expertiseList: some HTML {
-        Group {
+        Section {
             ForEach(expertise) { text in
                 expertiseText(text)
             }
@@ -89,7 +89,7 @@ struct ProjectsList: HTML {
     }
     
     var projectsList: some HTML {
-        Group {
+        Section {
             ForEach(projects) {
                 ProjectPreview(content: $0)
             }
@@ -102,17 +102,21 @@ struct ProjectsList: HTML {
     }
 
     var seeMoreButton: some HTML {
-        CTAButton("See more", target: "", style: .secondary)
-            .frame(maxWidth: 220)
-            .margin(.top, 32)
+//        Section {
+            CTAButton("See more", target: "", style: .secondary)
+                .frame(maxWidth: 250)
+                .margin(.top, 32)
+//        }
+        .style("margin-left: auto")
+        .style("margin-right: auto")
     }
 
     var coversCarousel: some HTML {
         CoversCarousel(covers: covers)
     }
     var projects: [Content] {
-        let projectsContents = allContent
-            .filter { $0.type == "projects" }
+        let projectsContents = content
+            .typed("projects")
             .sorted {
                 $0.index < $1.index
             }
@@ -124,8 +128,8 @@ struct ProjectsList: HTML {
     }
 
     var covers: [Content] {
-        allContent
-            .filter { $0.type == "book-covers" }
+        content
+            .typed("book-covers")
             .sorted {
                 $0.index < $1.index
             }

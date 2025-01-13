@@ -49,6 +49,10 @@ a {
     text-decoration: none;
 }
 
+a:hover {
+    color: #000;
+}
+
 .nav-button-dot {
     height: 8px;
     width: 8px;
@@ -67,6 +71,22 @@ a {
 
 .project-content a {
     text-decoration: underline;
+}
+
+.work-tool-item {
+    flex-basis: 100%;
+    
+    @media (min-width: 310px) {
+        flex-basis: 40%;
+    }
+    
+    @media (min-width: 412px) {
+        flex-basis: 28%;
+    }
+    
+    @media (min-width: 768px) {
+        flex-basis: 0;
+    }
 }
 
 .process-card {

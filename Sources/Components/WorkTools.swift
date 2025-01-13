@@ -11,7 +11,7 @@ struct WorkTools: HTML, BlockHTML {
     var columnWidth: ColumnWidth = .automatic
     
     var body: some HTML {
-        Group {
+        Section {
             Text("Tools I use for my daily work")
                 .font(.title2)
 
@@ -24,6 +24,11 @@ struct WorkTools: HTML, BlockHTML {
                 workTool(.proCreate)
             }
             .margin(.top, 24)
+            .style("display: flex")
+            .style("flex-wrap: wrap")
+            .style("flex-direction: row")
+            .style("align-items: flex-start")
+            .style("gap: 24px")
         }
         .horizontalAlignment(.center)
         .background(.white.opacity(0.4))
@@ -32,14 +37,25 @@ struct WorkTools: HTML, BlockHTML {
     }
 
     func workTool(_ tool: ToolType) -> some HTML {
-        Group {
-            Image(tool.imagePath, description: "\(tool.name) icon")
-                .resizable()
-                .frame(maxWidth: 48, maxHeight: 48)
-            Text(tool.name)
-                .font(.title5)
-                .margin(.top, 8)
+        Section {
+            Section {
+                Image(tool.imagePath, description: "\(tool.name) icon")
+                    .resizable()
+                    .frame(maxWidth: 48, maxHeight: 48)
+                Text(tool.name)
+                    .font(.title5)
+                    .margin(.top, 8)
+            }
+            .horizontalAlignment(.center)
         }
+        .horizontalAlignment(.center)
+        .style("display: flex")
+        .style("flex-grow: 1")
+        .style("flex-shrink: 0")
+        .style("flex-direction: column")
+        .style("justify-content: center")
+        .class("work-tool-item")
+        
     }
     
     enum ToolType: CaseIterable {

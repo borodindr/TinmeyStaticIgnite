@@ -19,10 +19,10 @@ struct CoversCarousel: HTML {
     }
 
     var body: some HTML {
-        Group {
-            Group {
-                Group {
-                    Group {
+        Section {
+            Section {
+                Section {
+                    Section {
                         ForEach(covers) { cover in
                             coverCard(cover: cover)
                         }
@@ -42,14 +42,14 @@ struct CoversCarousel: HTML {
     }
     
     func coverCard(cover: Content) -> some HTML {
-        Group {
-            Group {
+        Section {
+            Section {
                 Image(cover.image ?? "", description: "")
                     .resizable()
                     .margin(.bottom, 16)
                     .class("carousel-image")
                 
-                Group {
+                Section {
                     Text(cover.tags.joined(separator: ", "))
                         .font(.title5)
                         .margin(.bottom, 16)

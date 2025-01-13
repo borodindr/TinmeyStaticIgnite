@@ -15,7 +15,7 @@ struct FillContainer<Content: HTML>: HTML {
     }
     
     var body: some HTML {
-        Group {
+        Section {
             content
                 .class("container")
         }

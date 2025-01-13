@@ -4,10 +4,13 @@ import Ignite
 struct HomePage: StaticLayout {
     var title = "Home"
     var path = "/"
+//    var description: String {
+//        "This is Home page"
+//    }
 
     var body: some HTML {
         GradientContainer {
-            Group {
+            Section {
                 titleText
                 descriptionText
                 ctaButtons
@@ -17,7 +20,7 @@ struct HomePage: StaticLayout {
         }
         
         FillContainer {
-            Group {
+            Section {
                 WorkTools()
             }
             .padding(.top, 80)
@@ -33,16 +36,6 @@ struct HomePage: StaticLayout {
         // <<< END
     }
 
-    func fillContainer(content: () -> some HTML) -> some HTML {
-        Group {
-            content()
-                .class("container")
-        }
-        .padding(.top, 80)
-        .padding(.bottom, 100)
-        .background(.olive)
-    }
-
     var titleText: some HTML {
         Text("Digital Designer")
             .font(.title1)
@@ -55,7 +48,7 @@ struct HomePage: StaticLayout {
     }
 
     var ctaButtons: some HTML {
-        Group {
+        Section {
             CTAButton("Get in touch", target: "", style: .primary)
             
             CTAButton("See resume", target: "", style: .secondary)
@@ -68,27 +61,6 @@ struct HomePage: StaticLayout {
         .style("row-gap: 24px")
         .margin(.top, 80)
     }
-
-//    var workTools: some HTML {
-//        Group {
-//            Text("Tools I use for my daily work")
-//                .font(.title2)
-//
-//            Section {
-//                WorkTools(tool: .figma)
-//                WorkTools(tool: .xd)
-//                WorkTools(tool: .illustrator)
-//                WorkTools(tool: .photoshop)
-//                WorkTools(tool: .inDesign)
-//                WorkTools(tool: .proCreate)
-//            }
-//            .margin(.top, 24)
-//        }
-//        .horizontalAlignment(.center)
-//        .background(.white.opacity(0.4))
-//        .cornerRadius(25)
-//        .padding(50)
-//    }
 }
 
 extension HomePage {

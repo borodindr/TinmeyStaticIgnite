@@ -7,7 +7,7 @@ struct NavBar: HTML {
     var body: some HTML { self }
     
     func render(context: PublishingContext) -> String {
-        Group {
+        Section {
             NavigationBar {
                 NavLink(target: HomePage(), context: context)
                 NavLink(target: ProjectsPage(), context: context)
@@ -77,7 +77,7 @@ struct NavLink: HTML, NavigationItem {
         if !isSelected {
             textElement
         } else {
-            Group {
+            Section {
                 textElement
                 Span()
                     .class("nav-button-dot")

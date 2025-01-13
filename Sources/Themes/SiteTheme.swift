@@ -8,13 +8,29 @@
 import Ignite
 
 struct SiteTheme: Theme {
-    var name: String = "light"
-    var font: Font? = .dmSans
-    var xxLargeHeadingSize: (any LengthUnit)? = 4
+    static var name: String = "light"
+    var font: Font = .dmSans
+    var xxLargeHeadingSize: LengthUnit = .px(4)
+    var syntaxHighlighterTheme: HighlighterTheme { .none }
 }
 
 extension Font {
     static var dmSans: Self {
-        Font(name: "DM Sans", source: "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap")
+        Font(
+            name: "DM Sans",
+            weight: .regular,
+            sources: dmSansSources
+        )
+    }
+
+    static var dmSansURL: URL { URL(static: "/fonts/DMSans-VariableFont_opsz,wght.ttf") }
+
+    static var dmSansSources: [FontSource] {
+        Weight.allCases.map {
+            FontSource(weight: $0, variant: .normal, url: dmSansURL)
+        } +
+        Weight.allCases.map {
+            FontSource(weight: $0, variant: .italic, url: dmSansURL)
+        }
     }
 }
