@@ -33,7 +33,7 @@ struct ProjectDetails: HTML {
         .margin(.bottom, 80)
         Section(content.body)
             .frame(maxWidth: 900)
-            .padding(.horizontal, 12)
+            .padding(.horizontal, 20)
             .class("container")
             .class("project-content")
     }

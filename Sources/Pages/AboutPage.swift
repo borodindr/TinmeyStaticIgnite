@@ -15,86 +15,90 @@ struct AboutPage: StaticLayout {
 //    }
 
     var body: some HTML {
-        GradientContainer {
-            Section {
-                Text("How I Got Here and What I Stand For")
-                    .margin(.bottom, 48)
-                    .font(.title1)
-                Text("Hey, I’m Katya Tinmey.")
-                    .font(.bodyExtraLarge)
-            }
-            .horizontalAlignment(.center)
-            .padding(.vertical, 120)
-        }
-        .margin(.bottom, 100)
-        
         Section {
-            Image("/images/about/about-me.jpg", description: "Photo of Katya Tinmey")
-//                .resizable()
-                .frame(maxHeight: 390)
-                .containerRelativeFrame(.center)
-                .margin(.bottom, 40)
+            GradientContainer {
+                Section {
+                    Text("How I got here and what I stand for")
+                        .margin(.bottom, 48)
+                        .font(.title1)
+                    Text("Hey, I’m Katya Tinmey.")
+                        .font(.bodyExtraLarge)
+                }
+                .horizontalAlignment(.center)
+                .padding(.vertical, 120)
+            }
+            .margin(.bottom, 100)
+            
+            Section {
+                Image("/images/about/about-me.jpg", description: "Photo of Katya Tinmey")
+                    .frame(maxHeight: 390)
+                    .containerRelativeFrame(.center)
+                    .margin(.bottom, 40)
                 
-            Text(
+                Text(
                 """
                 I was born and raised in the snowy mountains of Siberia (Republic of Tuva) and now call the sunny, vibrant city of Austin, Texas, home.
                 """
-            )
-            Text(
+                )
+                Text(
                 """
                 My curiosity about people and creativity led me to earn a Master’s degree in Communication Design, travel to different parts of the world, and learn how design connects with the human experience. Over the years, I’ve worked as a book cover designer, UX designer, brand designer, and web designer, gaining experience with all kinds of clients, budgets, and goals. 
                 """
-            )
-            Text(
+                )
+                Text(
                 """
                 I approach design with a mix of bold ideas, attention to detail, and a playful attitude. My goal is to create work that connects with people, makes them curious, and leaves an impression.
                 """
-            )
-            Text(
+                )
+                Text(
                 """
                 When I’m not designing, I’m probably drinking matcha and drawing in local book store, walking my dogs, or traveling the world—always finding ways to stay creative and active.
                 """
-            )
-            Text(
+                )
+                .margin(.bottom, 32)
+                
+                Text(
                 """
                 Available for freelance. 
                 """
-            )
-            Text(markdown:
+                )
+                Text(markdown:
                 """
-                [katya@tinmey.com](katya@tinmey.com)
+                [katya@tinmey.com](mailto:katya@tinmey.com)
                 """
-            )
-        }
-        .class("container")
-        .frame(maxWidth: 900)
-        .padding(.horizontal, 12)
-        .margin(.bottom, 140)
-        
-        FillContainer {
-            Section {
-                WorkTools()
+                )
             }
-            .padding(.top, 100)
-            .padding(.bottom, 140)
-        }
-        
-        FillContainer {
-            Section {
+            .class("container")
+            .class("main-text")
+            .frame(maxWidth: 900)
+            .padding(.horizontal, 20)
+            
+            FillContainer {
                 Section {
-                    Text("My Process")
-                        .margin(.bottom, 48)
-                        .font(.title2)
-                    Text("Get an inside look into my creative process and see what's come along.")
+                    WorkTools()
                 }
-                .horizontalAlignment(.center)
-                .margin(.bottom, 40)
-                
-                cardsList
+                .padding(.top, 100)
+                .padding(.bottom, 24)
             }
-            .padding(.top, 44)
-            .padding(.bottom, 200)
+            
+            FillContainer {
+                Section {
+                    Section {
+                        Text("My Process")
+                            .margin(.bottom, 48)
+                            .font(.title2)
+                        Text("Get an inside look into my creative process and see what's come along.")
+                    }
+                    .horizontalAlignment(.center)
+                    .margin(.bottom, 40)
+                    
+                    cardsList
+                }
+                .class("process")
+                .padding(.top, 100)
+            }
         }
+        .class("about")
     }
 
     var cardsList: some HTML {
@@ -116,7 +120,9 @@ struct AboutPage: StaticLayout {
         Section {
             Section {
                 Text(card.number)
-                    .font(.title3)
+                    .style("font-size: 48px")
+                    .style("line-height: 60px")
+                    .fontWeight(.black)
                     .foregroundStyle(.olive)
                     .margin(.bottom, 16)
                     .padding(0)

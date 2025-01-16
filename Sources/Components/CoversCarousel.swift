@@ -36,7 +36,7 @@ struct CoversCarousel: HTML {
             
             carouselScript
         }
-        .margin(.top, 205)
+        .style("margin-top: var(--carousel-top-margin)")
         .margin(.bottom, 100)
         .class("carousel-container")
     }

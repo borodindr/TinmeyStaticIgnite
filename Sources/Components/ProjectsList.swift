@@ -29,6 +29,12 @@ struct ProjectsList: HTML {
                 if limit != nil {
                     seeMoreButton
                 }
+                
+                Text("Book Cover Design")
+                    .font(.title2)
+                    .margin(.top, 120)
+                Text("In my past life as a book designer at Eksmo Publishing House, I brought stories to life through design and illustration, crafting covers and layouts for genres like non-fiction, sci-fi, young adult and etc. Hope you enjoy scrolling it!")
+                    .margin(.top, 40)
             }
             .horizontalAlignment(.center)
             .margin(.top, 64)
@@ -97,7 +103,7 @@ struct ProjectsList: HTML {
         .style("display: flex")
         .style("flex-wrap: wrap")
         .style("flex-direction: row")
-        .style("gap: 32px 100px")
+        .style("gap: 64px 100px")
         .margin(.top, 80)
     }
 

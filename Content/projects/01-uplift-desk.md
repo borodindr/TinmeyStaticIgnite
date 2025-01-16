@@ -17,7 +17,7 @@ The Wall Spaces Pricing Guide is a user-friendly tool designed to help customers
 - Role - Digital Designer.
 - Tools - Figma, Illustrator.
 
-### Process:
+#### Process:
 
 The approach to tackling a complex product like Wall Spaces, which includes numerous variables affecting pricing—such as size, type, and material—involved the following steps:
 

@@ -35,14 +35,6 @@ struct TinmeySite: Site {
     }
 }
 
-struct ProjectLayout: ContentLayout {
-    
-    var body: some HTML {
-        ProjectDetails(content: content)
-    }
-    
-}
-
 /*
  1. Site name:
     1. Tinmey

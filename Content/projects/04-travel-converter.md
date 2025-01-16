@@ -24,7 +24,7 @@ Individuals arriving in the USA from other countries often face the challenge of
 
 Many available applications for these conversions were either overly complex or inconvenient. As a recent immigrant and primary user, I took on the task of developing a solution with enthusiasm.
 
-[Download App in Apple Store]()
+[Download App in Apple Store](https://apps.apple.com/us/app/us-travel-unit-converter/id1625794629)
 
 ![Travel Converter app](/images/projects/travel-converter/01-US%20Travel%20Unit%20Converter%202025.jpg)
 
