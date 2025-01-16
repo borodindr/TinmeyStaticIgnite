@@ -102,13 +102,11 @@ struct ProjectsList: HTML {
     }
 
     var seeMoreButton: some HTML {
-//        Section {
-            CTAButton("See more", target: "", style: .secondary)
-                .frame(maxWidth: 250)
-                .margin(.top, 32)
-//        }
-        .style("margin-left: auto")
-        .style("margin-right: auto")
+        CTAButton("See more", target: "", style: .secondary)
+            .frame(maxWidth: 250)
+            .margin(.top, 32)
+            .style("margin-left: auto")
+            .style("margin-right: auto")
     }
 
     var coversCarousel: some HTML {

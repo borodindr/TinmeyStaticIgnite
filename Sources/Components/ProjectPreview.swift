@@ -47,7 +47,9 @@ struct ProjectPreview: HTML, BlockHTML {
                 .font(.callToActionButton)
                 .margin(.bottom, 16)
                 .style("border-bottom: 2px solid \(Color.olive.description)")
+                .class("cta")
         }
+        .class("project-preview")
         .style("flex-grow: 1")
         .style("flex-shrink: 0")
         .style("flex-basis: 40%")

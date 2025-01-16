@@ -69,6 +69,24 @@ a:hover {
     }
 }
 
+.cta {
+    @media (max-width: 768px) {
+        width: 100%;
+    }
+}
+
+.project-preview {
+    transition: transform 0.3s;
+}
+    
+.project-preview:hover {
+    transform: scale(0.95);
+}
+
+.project-preview:hover .cta {
+    color: rgb(154 177 83 / 100%);
+}
+
 .project-content a {
     text-decoration: underline;
 }

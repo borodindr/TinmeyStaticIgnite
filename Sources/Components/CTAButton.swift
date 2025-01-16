@@ -44,6 +44,7 @@ struct CTAButton: HTML, BlockHTML {
                         .foregroundStyle(foregroundColor)
                 }
         }
+        .class("cta")
     }
 
     var foregroundColor: Color {

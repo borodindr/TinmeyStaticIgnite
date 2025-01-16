@@ -48,7 +48,7 @@ struct ProjectLayout: ContentLayout {
     1. Tinmey
     2. Katya Tinmey
     3. Tinmey Design
- 2. Page title suffix. You see in browser tab:
+ 2. Page title suffix where [title] is page title like Home or Projects. You see it in browser tab:
     1. [title] - Tinmey
     2. [title]|Tinmey
     3. [title] - Katya Tinmey
