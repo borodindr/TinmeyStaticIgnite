@@ -3,13 +3,13 @@ description: A Japanese restaurant mobile (iOS) app
 subtitle: A Japanese restaurant mobile (iOS) app
 year: 2023
 tags: UI/UX
-image: /images/projects/j-app/00-j-app.jpg
+image: /images/projects/j-app/j-app-project-cover.jpg
 path: /projects/j-app
-index: 1
+index: 2
 ---
 # J•App
 
-![High fidelity](/images/projects/j-app/01-j-app-high-fid.jpg)
+![J-App Hero](/images/projects/j-app/j-app-hero.jpg)
 
 ## About the project
 
@@ -31,13 +31,13 @@ Duration: 5 months (Oct – Nov. 2023)
 
 ## Steps
 
-![High fidelity](/images/projects/j-app/02-j-app-steps.jpg)
+![Steps](/images/projects/j-app/j-app-steps.jpg)
 
 ### 1. Market research
 
 I began with some secondary research to gain a better understanding of the market. As a result of market research, some of my assumptions have changed such as: the age or gender of the target audience. Here are some of the key ideas I discovered:
 
-![High fidelity](/images/projects/j-app/03-j-app-market-research.jpg)
+![Market research](/images/projects/j-app/j-app-market-research.jpg)
 
 ### 2. Competitive Audit
 
@@ -47,47 +47,47 @@ Through Yelp I identified my direct competitors in Austin by comparing the price
 - Show globally recognizable icons for ingredients, warnings such as spiciness or allergens.
 - Demonstrate not only the name but also photos of the dishes. Include additional information such as calories, weight or type of cooking.
 
-![High fidelity](/images/projects/j-app/04-j-app-competitors.jpg)
+![Competitors](/images/projects/j-app/j-app-competitors.jpg)
 
 ### 3. User Personas
 
 To start getting an idea of who J•App users are, I used everything that I have learned so far from my secondary research to create personas. I conducted interviews with people whom I know personally to learn more about the different experiences they have had with choosing and ordering Japanese food. I wanted to understand common goals, motivations, challenges and frustrations people face through the whole process of ordering Japanese food.
 
-![High fidelity](/images/projects/j-app/05-j-app-user-personas.jpg)
+![User Personas](/images/projects/j-app/j-app-user-personas-1.jpg)
 
-![High fidelity](/images/projects/j-app/06-j-app-user-personas.jpg)
+![User Personas](/images/projects/j-app/j-app-user-personas-2.jpg)
 
 ### 4. Defining the Problems
 
 After market and user research, I started to define project goals to get a clear understanding of what J•App is trying to achieve and where the business and user goals align to provide a right solution for the users’ problems.
 
-![High fidelity](/images/projects/j-app/07-j-app-defining.jpg)
+![Problem definition](/images/projects/j-app/j-app-defining-1.jpg)
 
-![High fidelity](/images/projects/j-app/08-j-app-defining.jpg)
+![Problem and solution](/images/projects/j-app/j-app-defining-2.jpg)
 
 ### 5. User Flow
 
-![High fidelity](/images/projects/j-app/09-j-app-user-flow.jpg)
+![User Flow](/images/projects/j-app/j-app-user-flow.jpg)
 
 ### 6. Storyboards
 
 Scenario: The Japanese Restaurant App that has additional information like meal or ingredients description.
 
-![High fidelity](/images/projects/j-app/10-j-app-storyboard.jpg)
+![Storyboard 1](/images/projects/j-app/j-app-storyboard-1.jpg)
 
-![High fidelity](/images/projects/j-app/11-j-app-storyboard.jpg)
+![Storyboard 2](/images/projects/j-app/j-app-storyboard-2.jpg)
 
 ### 7. Low-Fidelity Wireframes
 
 Using my understanding of the user and my goals for the app, I worked on making informed decisions on how to design J•App’s screens by sketching low-fidelity wireframes. 
 
-![High fidelity](/images/projects/j-app/12-j-app-low-fid-prototypes.jpg)
+![Low-Fidelity Wireframes](/images/projects/j-app/j-app-low-fid-prototypes.jpg)
 
 ### 8. Mid-Fidelity Wireframes
 
 After I sketched out my ideas, I wanted to test the decisions I made and make sure that the structure and flow of the app is intuitive for users. Before working on the visual design, I wanted to first make sure that the design was functional. In order to do this, I decided to create a mid-fidelity prototype which would help me quickly test the design on real users and make any priority revisions before integrating the branding and visual design.
 
-![High fidelity](/images/projects/j-app/13-j-app-mid-fid-prototypes.jpg)
+![Mid-Fidelity Wireframes](/images/projects/j-app/j-app-mid-fid-prototypes.jpg)
 
 ### 9. Usability Study
 
@@ -100,13 +100,13 @@ Before working on the visual design, I wanted to first make sure that the design
 **Average time:** 3 minutes
 Overall, the testing showed positive results, but there were distinct areas where users faced questions and difficulties.
 
-![High fidelity](/images/projects/j-app/14-j-app-usability-study.jpg)
+![Usability Study](/images/projects/j-app/j-app-usability-study.jpg)
 
 ### 10. Branding and UI System
 
 After making the revisions to my design to improve it’s usability, I now wanted to think about how I would convey J•App brand visually.  J•App’s branding reflects the attributes: Welcoming, Simple and Modern and I worked on setting the visual direction of it’s branding to convey its unique identity.
 
-![High fidelity](/images/projects/j-app/15-j-app-ui.jpg)
+![Branding and UI System](/images/projects/j-app/j-app-ui.jpg)
 
 ### 11. High-Fidelity Designs
 
@@ -116,8 +116,8 @@ Taking my revised wireframes, I then worked on creating final mockups and create
 - All buttons contain icons in addition to text.
 - The most important difference of this app is the presence of a Food Guide screen with a description of all the unique dishes and ingredients of Japanese cuisine.
 
-![High fidelity](/images/projects/j-app/17-1-j-app-high-fid.jpg)
+![High-Fidelity Designs](/images/projects/j-app/j-app-high-fid-1.jpg)
 
-![High fidelity](/images/projects/j-app/17-2-j-app-high-fid.jpg)
+![High-Fidelity Designs](/images/projects/j-app/j-app-high-fid-2.jpg)
 
-![High fidelity](/images/projects/j-app/18-j-app-end.jpg)
+![Thank you](/images/projects/j-app/j-app-end.jpg)

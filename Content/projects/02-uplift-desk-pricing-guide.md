@@ -3,9 +3,9 @@ description: Website navigation menu design
 subtitle: Wall Spaces pricing guide
 year: 2024
 tags: UI/UX
-image: /images/projects/uplift-desk/ud-pricer-project-cover.jpg
-path: /projects/uplift-desk
-index: 0
+image: /images/projects/uplift-desk-pricing-guide/ud-pricing-guide-project-cover.jpg
+path: /projects/uplift-desk-pricing-guide
+index: 1
 ---
 # UPLIFT Desk
 
@@ -31,8 +31,8 @@ The approach to tackling a complex product like Wall Spaces, which includes nume
 This process ensured a user-friendly interface that simplifies product exploration and decision-making.
 
 
-![Pricing Guide](/images/projects/uplift-desk/Pricing%20Guide%20for%20UPLIFT%20Spaces%20Wall%20System%20-%20V3.jpg)
+![Pricing Guide for UPLIFT Spaces Wall System](/images/projects/uplift-desk-pricing-guide/ud-pricing-guide-for-uplift-spaces-wall-system.jpg)
 
 ## Component Library
 
-![Pricing Guide](/images/projects/uplift-desk/UD-pricing-working-file.jpg)
+![Pricing Guide Component Library](/images/projects/uplift-desk-pricing-guide/ud-pricing-guide-component-library.jpg)
