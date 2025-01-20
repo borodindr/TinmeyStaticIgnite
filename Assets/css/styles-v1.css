@@ -1,6 +1,6 @@
 :root {
     --carousel-buttons-spacing: 12px;
-    --carousel-top-margin: 205px;
+    --carousel-top-margin: 140px;
     
     @media (max-width: 767px) {
         --carousel-top-margin: 125px;
@@ -98,10 +98,12 @@ a:hover {
 
 .project-content {
     h2 {
+        margin-top: 64px;
         margin-bottom: 24px;
     }
     
     h3 {
+        margin-top: 48px;
         margin-bottom: 24px;
     }
     
@@ -119,6 +121,10 @@ a:hover {
     
     ul {
         margin-bottom: 24px;
+    }
+    
+    img {
+/*        margin-top: 40px;*/
     }
 }
 
@@ -174,14 +180,12 @@ a:hover {
     text-decoration: underline;
 }
 
-.f-carousel {
-    --f-carousel-slide-width: 90%;
+.footer a:hover {
+    text-decoration: underline;
 }
 
-@media (min-width: 768px) {
-    .f-carousel {
-        --f-carousel-slide-width: calc(100% / 3);
-    }
+.is-horizontal .f-carousel__nav .f-button.is-prev,.is-horizontal .f-carousel__nav .f-button.is-next,.is-horizontal .fancybox__nav .f-button.is-prev,.is-horizontal .fancybox__nav .f-button.is-next {
+    top: calc(var(--carousel-top-margin) / 3 * -1);
 }
 
 .carousel-container {
@@ -194,56 +198,57 @@ a:hover {
 }
 
 .carousel-image {
+    margin-left: auto;
+    margin-right: auto;
+    
+    @media (min-width: 425px) {
+        height: 400px;
+    }
+    
     @media (min-width: 768px) {
-        height: 550px;
+        height: 430px;
     }
 }
 
-.is-horizontal .f-carousel__nav .f-button.is-prev,.is-horizontal .f-carousel__nav .f-button.is-next,.is-horizontal .fancybox__nav .f-button.is-prev,.is-horizontal .fancybox__nav .f-button.is-next {
-    top: calc(var(--carousel-top-margin) / 2 * -1);
-}
-
-/*.f-button {*/
-/*    padding: 10px*/
-/*}*/
-
 #myCarousel {
-/*    --f-carousel-slide-width: 90%;*/
-    --f-carousel-slide-width: calc(100% / 2);
+    --f-carousel-slide-width: 80%;
     --f-carousel-slide-height: auto;
-    --f-carousel-spacing: 40px;
+    --f-carousel-spacing: 20px;
     
+    /* Buttons style */
     --f-button-width: 44px;
     --f-button-height: 44px;
+    --f-button-color: black;
+    --f-button-border-radius: 50%;
+    --f-button-border: 1px solid;
+/*    --f-button-bg: #fff4;*/
+/*    --f-button-hover-bg: #fff;*/
+    
+    /* Buttons arrow SVG style */
     --f-button-svg-width: 20px;
     --f-button-svg-height: 20px;
     --f-button-svg-stroke-width: 2.5;
+    
+    /* Buttons position */
     --f-button-next-pos: calc(100vw / 2 - 44px - (var(--carousel-buttons-spacing) / 2));
     --f-button-prev-pos: calc(100vw / 2 - 44px - 6px);
-    
-    
-    --f-button-color: black;
-    --f-button-border-radius: 50%;
-    
-    
-    --f-button-border: 1px solid;
-    
+
+    /* Dots style */
     --f-carousel-dot-color: black;
-/*    --f-button-border-radius: 50%;*/
-/*    --f-button-bg: #fff4;*/
-/*    --f-button-hover-bg: #fff;*/
+
     max-width: var(--work-width-large);
     margin-bottom: var(--f-carousel-dots-height);
     margin-left: auto;
     margin-right: auto;
-}
-
-@media (min-width: 768px) {
-    #myCarousel {
-/*        --f-carousel-slide-width: calc(100% / 4);*/
-        --f-carousel-slide-width: auto;
-        --f-carousel-slide-height: 710px;
-        
+    
+    @media (min-width: 425px) {
+        --f-carousel-slide-width: 255px;
+        --f-carousel-slide-height: 590px;
+    }
+    
+    @media (min-width: 768px) {
+        --f-carousel-slide-width: 275px;
+        --f-carousel-slide-height: 620px;
     }
 }
 

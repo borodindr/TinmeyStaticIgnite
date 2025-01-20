@@ -12,19 +12,19 @@ struct NavBar: HTML {
                 NavLink(target: HomePage(), context: context)
                 NavLink(target: ProjectsPage(), context: context)
                 NavLink(target: AboutPage(), context: context)
-                NavLink("Let's chat", target: "", isSelected: false)
+                NavLink("Let's chat", target: "mailto:katya@tinmey.com", isSelected: false)
             } logo: {
                 Text("KATYA TINMEY")
                     .fontWeight(.black)
                     .font(.title4)
-                    .margin(.vertical, 27)
+                    .margin(.vertical, 15)
             }
             .navigationItemAlignment(.trailing)
             .position(.fixedTop)
             .background(.peach)
-            .frame(minHeight: 100)
+            .frame(minHeight: 80)
         }
-        .frame(height: 100)
+        .frame(height: 80)
         .background(.peach)
         .render(context: context)
     }

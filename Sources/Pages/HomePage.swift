@@ -23,7 +23,7 @@ struct HomePage: StaticLayout {
             Section {
                 WorkTools()
             }
-            .padding(.top, 80)
+            .padding(.top, 100)
             .padding(.bottom, 100)
         }
         
@@ -45,6 +45,9 @@ struct HomePage: StaticLayout {
         Text("Hey, I’m Katya Tinmey, a UI+UX designer with over 8 years of design experience, currently focused on redesigning an intuitive e-commerce website for B2B and B2C users at UPLIFT Desk. Based in Austin, Texas.")
             .font(.bodyExtraLarge)
             .margin(.top, 40)
+            .style("margin-left: auto")
+            .style("margin-right: auto")
+            .frame(maxWidth: 900)
     }
 
     var ctaButtons: some HTML {
@@ -59,7 +62,7 @@ struct HomePage: StaticLayout {
         .style("flex-wrap: wrap")
         .style("column-gap: 80px")
         .style("row-gap: 24px")
-        .margin(.top, 80)
+        .margin(.top, 64)
     }
 }
 

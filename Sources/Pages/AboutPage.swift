@@ -70,7 +70,7 @@ struct AboutPage: StaticLayout {
             }
             .class("container")
             .class("main-text")
-            .frame(maxWidth: 900)
+            .frame(maxWidth: 800)
             .padding(.horizontal, 20)
             
             FillContainer {
@@ -85,7 +85,7 @@ struct AboutPage: StaticLayout {
                 Section {
                     Section {
                         Text("My Process")
-                            .margin(.bottom, 48)
+                            .margin(.bottom, 24)
                             .font(.title2)
                         Text("Get an inside look into my creative process and see what's come along.")
                     }

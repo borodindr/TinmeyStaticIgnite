@@ -72,21 +72,35 @@ struct CoversCarousel: HTML {
         .class("f-carousel__slide")
     }
 
+//    var carouselScript: some HTML {
+//        Script(code: """
+//        const container = document.getElementById("myCarousel");
+//        const options = {
+//            Autoplay: {
+//                timeout: 3000,
+//                showProgress: false
+//            },
+//            infinite: true,
+//            center: true,
+//            fill: false,
+//            preload: 3,
+//            slidesPerPage: 1
+//        };
+//        new Carousel(container, options, { Autoplay });
+//        """)
+//    }
+    
     var carouselScript: some HTML {
         Script(code: """
         const container = document.getElementById("myCarousel");
         const options = {
-            Autoplay: {
-                timeout: 3000,
-                showProgress: false
-            },
             infinite: true,
             center: true,
             fill: false,
             preload: 3,
             slidesPerPage: 1
         };
-        new Carousel(container, options, { Autoplay });
+        new Carousel(container, options);
         """)
     }
 }

@@ -30,10 +30,11 @@ struct ProjectDetails: HTML {
             .horizontalAlignment(.center)
             .padding(.vertical, 120)
         }
-        .margin(.bottom, 80)
+        .margin(.bottom, 40)
         Section(content.body)
             .frame(maxWidth: 900)
             .padding(.horizontal, 20)
+            .margin(.bottom, 80)
             .class("container")
             .class("project-content")
     }

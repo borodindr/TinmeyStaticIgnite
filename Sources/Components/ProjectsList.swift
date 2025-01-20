@@ -18,11 +18,11 @@ struct ProjectsList: HTML {
     var body: some HTML {
         Section {
             Section {
-                titleText
                 subtitleText
                 expertiseList
+                titleText
+                ctaHeader
                 if limit != nil {
-                    ctaHeader
                     ctaButton
                 }
                 projectsList
@@ -34,7 +34,10 @@ struct ProjectsList: HTML {
                     .font(.title2)
                     .margin(.top, 120)
                 Text("In my past life as a book designer at Eksmo Publishing House, I brought stories to life through design and illustration, crafting covers and layouts for genres like non-fiction, sci-fi, young adult and etc. Hope you enjoy scrolling it!")
-                    .margin(.top, 40)
+                    .margin(.top, 24)
+                    .style("margin-left: auto")
+                    .style("margin-right: auto")
+                    .frame(maxWidth: 900)
             }
             .horizontalAlignment(.center)
             .margin(.top, 64)
@@ -47,12 +50,13 @@ struct ProjectsList: HTML {
     var titleText: some HTML {
         Text("Projects")
             .font(.title2)
+            .margin(.top, 80)
     }
 
     var subtitleText: some HTML {
         Text("Areas of expertise")
-            .font(.title3)
-            .margin(.top, 38)
+            .font(.title2)
+//            .margin(.top, 24)
     }
 
     var expertiseList: some HTML {
@@ -83,7 +87,10 @@ struct ProjectsList: HTML {
 
     var ctaHeader: some HTML {
         Text("Get an inside look into my creative process and see what's come along.")
-            .margin(.top, 56)
+            .margin(.top, 24)
+            .style("margin-left: auto")
+            .style("margin-right: auto")
+            .frame(maxWidth: 900)
     }
 
     var ctaButton: some HTML {
@@ -91,7 +98,7 @@ struct ProjectsList: HTML {
             .style("display: flex")
             .style("flex-direction: column")
             .style("align-items: center")
-            .margin(.top, 40)
+            .margin(.top, 48)
     }
     
     var projectsList: some HTML {
@@ -103,14 +110,14 @@ struct ProjectsList: HTML {
         .style("display: flex")
         .style("flex-wrap: wrap")
         .style("flex-direction: row")
-        .style("gap: 64px 100px")
-        .margin(.top, 80)
+        .style("gap: 80px 100px")
+        .margin(.top, 100)
     }
 
     var seeMoreButton: some HTML {
         CTAButton("See more", target: "", style: .secondary)
             .frame(maxWidth: 250)
-            .margin(.top, 32)
+            .margin(.top, 64)
             .style("margin-left: auto")
             .style("margin-right: auto")
     }

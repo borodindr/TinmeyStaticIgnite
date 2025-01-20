@@ -9,6 +9,8 @@ index: 1
 ---
 # J•App
 
+![High fidelity](/images/projects/j-app/01-j-app-high-fid.jpg)
+
 ## About the project
 
 Duration: 5 months (Oct – Nov. 2023)
@@ -26,8 +28,6 @@ Duration: 5 months (Oct – Nov. 2023)
 3. Icons showing allergens, types of meat, spiciness levels save users from any surprises and add smoothness to the user experience.
 
 [**Figma Prototype**]()
-
-![High fidelity](/images/projects/j-app/01-j-app-high-fid.jpg)
 
 ## Steps
 
@@ -116,8 +116,8 @@ Taking my revised wireframes, I then worked on creating final mockups and create
 - All buttons contain icons in addition to text.
 - The most important difference of this app is the presence of a Food Guide screen with a description of all the unique dishes and ingredients of Japanese cuisine.
 
-![High fidelity](/images/projects/j-app/17-2-j-app-high-fid.jpg)
-
 ![High fidelity](/images/projects/j-app/17-1-j-app-high-fid.jpg)
+
+![High fidelity](/images/projects/j-app/17-2-j-app-high-fid.jpg)
 
 ![High fidelity](/images/projects/j-app/18-j-app-end.jpg)
