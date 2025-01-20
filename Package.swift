@@ -4,7 +4,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "IgniteStarter",
+    name: "TinmeyStaticIgnite",
     platforms: [.macOS(.v14)],
     dependencies: [
 //        .package(name: "Ignite", path: "../../../Libraries/Ignite")
@@ -12,7 +12,7 @@ let package = Package(
     ],
     targets: [
         .executableTarget(
-            name: "IgniteStarter",
+            name: "TinmeyStaticIgnite",
             dependencies: ["Ignite"]),
     ]
 )

@@ -35,6 +35,7 @@ struct CoversCarousel: HTML {
             .id("myCarousel")
             
             carouselScript
+            fancyboxScript
         }
         .style("margin-top: var(--carousel-top-margin)")
         .margin(.bottom, 100)
@@ -44,10 +45,14 @@ struct CoversCarousel: HTML {
     func coverCard(cover: Content) -> some HTML {
         Section {
             Section {
-                Image(cover.image ?? "", description: "")
-                    .resizable()
-                    .margin(.bottom, 16)
-                    .class("carousel-image")
+                Link(target: cover.image ?? "") {
+                    Image(cover.image ?? "", description: "")
+                        .resizable()
+                        .margin(.bottom, 16)
+                        .class("carousel-image")
+                }
+                .customAttribute(name: "data-fancybox", value: "gallery")
+                .customAttribute(name: "data-caption", value: dataCaption(for: cover))
                 
                 Section {
                     Text(cover.tags.joined(separator: ", "))
@@ -72,35 +77,33 @@ struct CoversCarousel: HTML {
         .class("f-carousel__slide")
     }
 
-//    var carouselScript: some HTML {
-//        Script(code: """
-//        const container = document.getElementById("myCarousel");
-//        const options = {
-//            Autoplay: {
-//                timeout: 3000,
-//                showProgress: false
-//            },
-//            infinite: true,
-//            center: true,
-//            fill: false,
-//            preload: 3,
-//            slidesPerPage: 1
-//        };
-//        new Carousel(container, options, { Autoplay });
-//        """)
-//    }
+    func dataCaption(for cover: Content) -> String {
+        "\(cover.title) by \(cover.author) (\(cover.year))"
+    }
     
     var carouselScript: some HTML {
         Script(code: """
         const container = document.getElementById("myCarousel");
         const options = {
+            Autoplay: {
+                timeout: 3000,
+                showProgress: false
+            },
             infinite: true,
             center: true,
             fill: false,
             preload: 3,
             slidesPerPage: 1
         };
-        new Carousel(container, options);
+        new Carousel(container, options, { Autoplay });
+        """)
+    }
+    
+    var fancyboxScript: some HTML {
+        Script(code: """
+        Fancybox.bind('[data-fancybox="gallery"]', {
+          
+        });
         """)
     }
 }

@@ -19,19 +19,17 @@ struct SiteLayout: Layout {
                 // autoplay
                 Script(file: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.autoplay.umd.js")
                 MetaLink(href: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.autoplay.css", rel: .stylesheet)
+                // fancybox
+                Script(file: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js")
+                MetaLink(href: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css", rel: .stylesheet)
                 
-//                MetaLink(href: "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap", rel: .stylesheet)
                 // local styles
                 MetaLink(href: "/css/styles-v1.css", rel: .stylesheet)
             }
             
             HTMLBody {
                 NavBar()
-//                if page.description == "" {
-                    Group(page.body)
-//                } else {
-//                    ProjectDetails(page: page)
-//                }
+                Group(page.body)
                 Footer()
             }
             .ignorePageGutters()
