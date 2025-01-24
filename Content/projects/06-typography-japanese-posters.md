@@ -2,9 +2,9 @@
 displayTitle: Typography in Japanese Posters
 description: A Visual journey: research and design of Japanese typography
 subtitle: A Visual journey: research and design of Japanese typography
-year: 2025???
-tags: UI/UX???
-image: /images/projects/typography-japanese-posters/01-japanese-typography-in-posters.jpg
+year: 2019
+tags: typography???
+image: /images/projects/typography-japanese-posters/j-typography-project-cover.jpg
 path: /projects/typography-in-japanese-posters
 index: 5
 ---
