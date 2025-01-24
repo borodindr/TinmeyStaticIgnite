@@ -8,15 +8,9 @@
 import Ignite
 
 struct CoversCarousel: HTML {
-    var covers: [Content]
+    var covers: [BookCover] = BookCover.all
     var id = UUID().uuidString.truncatedHash
     private let carouselID = "carousel\(UUID().uuidString.truncatedHash)"
-    
-    init(covers: [Content]) {
-        self.covers = covers.sorted { lhs, rhs in
-            lhs.index < rhs.index
-        }
-    }
 
     var body: some HTML {
         Section {
@@ -42,11 +36,11 @@ struct CoversCarousel: HTML {
         .class("carousel-container")
     }
     
-    func coverCard(cover: Content) -> some HTML {
+    func coverCard(cover: BookCover) -> some HTML {
         Section {
             Section {
-                Link(target: cover.image ?? "") {
-                    Image(cover.image ?? "", description: "")
+                Link(target: cover.image) {
+                    Image(cover.image, description: "")
                         .resizable()
                         .margin(.bottom, 16)
                         .class("carousel-image")
@@ -55,7 +49,7 @@ struct CoversCarousel: HTML {
                 .customAttribute(name: "data-caption", value: dataCaption(for: cover))
                 
                 Section {
-                    Text(cover.tags.joined(separator: ", "))
+                    Text(cover.tags)
                         .font(.title5)
                         .margin(.bottom, 16)
                     
@@ -77,7 +71,7 @@ struct CoversCarousel: HTML {
         .class("f-carousel__slide")
     }
 
-    func dataCaption(for cover: Content) -> String {
+    func dataCaption(for cover: BookCover) -> String {
         "\(cover.title) by \(cover.author) (\(cover.year))"
     }
     

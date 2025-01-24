@@ -43,7 +43,7 @@ struct ProjectsList: HTML {
             .margin(.top, 64)
             .class("container")
             
-            coversCarousel
+            CoversCarousel()
         }
     }
 
@@ -56,7 +56,6 @@ struct ProjectsList: HTML {
     var subtitleText: some HTML {
         Text("Areas of expertise")
             .font(.title2)
-//            .margin(.top, 24)
     }
 
     var expertiseList: some HTML {
@@ -115,16 +114,13 @@ struct ProjectsList: HTML {
     }
 
     var seeMoreButton: some HTML {
-        CTAButton("See more", target: "", style: .secondary)
+        CTAButton("See more", target: ProjectsPage().path, style: .secondary)
             .frame(maxWidth: 250)
             .margin(.top, 64)
             .style("margin-left: auto")
             .style("margin-right: auto")
     }
-
-    var coversCarousel: some HTML {
-        CoversCarousel(covers: covers)
-    }
+    
     var projects: [Content] {
         let projectsContents = content
             .typed("projects")
@@ -138,23 +134,18 @@ struct ProjectsList: HTML {
         }
     }
 
-    var covers: [Content] {
-        content
-            .typed("book-covers")
-            .sorted {
-                $0.index < $1.index
-            }
-    }
-
     var expertise: [String] {
         [
+            "UX research",
+            "UI design",
+            "product design",
             "web design",
-            "UI/UX",
-            "mobile design",
-            "graphic design",
-            "typography",
-            "branding",
-            "illustration"
+            "mobile app design",
+            "wireframing",
+            "prototyping",
+            "interaction design (IxD)",
+            "information architecture (ia)",
+            "accessibility (a11y)"
         ]
     }
 }

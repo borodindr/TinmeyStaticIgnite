@@ -17,7 +17,7 @@ struct ProjectDetails: HTML {
     var body: some HTML {
         GradientContainer {
             Section {
-                Text(content.title)
+                Text(content.displayTitle)
                     .margin(.bottom, 48)
                     .font(.title1)
                 Text(description)

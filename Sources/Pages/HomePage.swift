@@ -4,9 +4,12 @@ import Ignite
 struct HomePage: StaticLayout {
     var title = "Home"
     var path = "/"
-//    var description: String {
-//        "This is Home page"
-//    }
+    var image: URL? {
+        URL(static: "/images/about/about-me.jpg")
+    }
+    var description: String {
+        "This is Home page"
+    }
 
     var body: some HTML {
         GradientContainer {

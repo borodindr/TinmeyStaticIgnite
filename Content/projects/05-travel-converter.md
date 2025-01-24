@@ -57,3 +57,5 @@ In the logo, my aim was to convey two concepts seamlessly: the conversion of fun
 ![High-fidelity designs](/images/projects/travel-converter/travel-converter-high-fidelity-1.jpg)
 
 ![High-fidelity designs](/images/projects/travel-converter/travel-converter-high-fidelity-2.jpg)
+
+![High-fidelity designs](/images/projects/travel-converter/travel-converter-high-fidelity-3.jpg)

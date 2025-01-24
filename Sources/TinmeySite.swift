@@ -15,11 +15,17 @@ struct IgniteWebsite {
 }
 
 struct TinmeySite: Site {
+    static var baseURL: URL { URL(static: "https://7fe549dd31391a.lhr.life") }
+//    static var baseURL: URL { URL(static: "https://www.tinmey.com") }
+    
     var author = "Katya Tinmey"
-    var titleSuffix = " – Tinmey"
+    var titleSuffix = " | Katya Tinmey"
     var name = "Katya Tinmey"
-    var url = URL(static: "https://www.tinmey.com")
+    var url = baseURL
     var homePage = HomePage()
+    var markdownRenderer: CustomMarkdownToHTML.Type {
+        CustomMarkdownToHTML.self
+    }
     var layout: some Layout {
         SiteLayout()
     }
@@ -36,21 +42,8 @@ struct TinmeySite: Site {
 }
 
 /*
- 1. Site name:
-    1. Tinmey
-    2. Katya Tinmey
-    3. Tinmey Design
- 2. Page title suffix where [title] is page title like Home or Projects. You see it in browser tab:
-    1. [title] - Tinmey
-    2. [title]|Tinmey
-    3. [title] - Katya Tinmey
-    4. [title]|Katya Tinmey
-    5. [title] - Tinmey Design
-    6. [title]|Tinmey Design
  3. Choose images for each page when sharing
  4. Choose description for each page when sharing
- 
- 
  
  og:title - page title. Takes from Page object
  og:type - doesn't exist now

@@ -36,7 +36,7 @@ struct ProjectPreview: HTML, BlockHTML {
                 .foregroundStyle(.olive)
                 .margin(.bottom, 4)
             
-            Text(content.title)
+            Text(content.displayTitle)
                 .font(.title3)
                 .margin(.bottom, 4)
             

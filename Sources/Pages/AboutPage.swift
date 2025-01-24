@@ -10,9 +10,12 @@ import Ignite
 struct AboutPage: StaticLayout {
     var title: String = "About"
     var path: String = "/about"
-//    var description: String {
-//        "This is About page"
-//    }
+    var image: URL? {
+        URL(static: "/images/about/about-me.jpg")
+    }
+    var description: String {
+        "This is About page"
+    }
 
     var body: some HTML {
         Section {

@@ -1,13 +1,16 @@
 ---
-description: Website navigation menu design
+displayTitle: UPLIFT Desk
+description: Wall Spaces pricing guide
 subtitle: Wall Spaces pricing guide
-year: 2024
+year: 2025
 tags: UI/UX
 image: /images/projects/uplift-desk-pricing-guide/ud-pricing-guide-project-cover.jpg
 path: /projects/uplift-desk-pricing-guide
 index: 1
 ---
-# UPLIFT Desk
+# UPLIFT Desk Wall Systems
+
+![UPLIFT Desk CTA Buttons Redesign Hero](/images/projects/uplift-desk-pricing-guide/ud-pricing-guide-hero.jpg)
 
 ## About the Project
 

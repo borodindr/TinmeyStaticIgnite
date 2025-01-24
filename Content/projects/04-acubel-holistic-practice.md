@@ -9,6 +9,8 @@ index: 3
 ---
 # Acubel Holistic Practice
 
+![Acubel work page](/images/projects/acubel-holistic-practice/acubel-work-page.jpg)
+
 ## About the Project
 
 Acubel Holistic Practice is a private traditional Chinese medicine clinic with locations in London, York, and Ilkley, UK. 
@@ -27,5 +29,3 @@ A modern website was developed, optimized for both desktop and mobile devices. F
 As a result, the client received their first booking through the website on the very first day of its launch. Furthermore, 98% of users are individuals who arrived directly through Google search, thanks to precise SEO word selection. Additionally, 21% of visitors reach the feedback form and leave their information, boosting client engagement and conversion rates.
 
 [acubel.com](https://www.acubelpractice.com)
-
-![Acubel work page](/images/projects/acubel-holistic-practice/acubel-work-page.jpg)

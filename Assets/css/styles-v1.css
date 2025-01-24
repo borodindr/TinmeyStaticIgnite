@@ -3,7 +3,7 @@
     --carousel-top-margin: 140px;
     
     @media (max-width: 767px) {
-        --carousel-top-margin: 125px;
+        --carousel-top-margin: 64px;
     }
 }
 
@@ -210,6 +210,12 @@ a:hover {
     }
 }
 
+.f-carousel__nav {
+    @media (max-width: 767px) {
+        display: none;
+    }
+}
+
 #myCarousel {
     --f-carousel-slide-width: 80%;
     --f-carousel-slide-height: auto;
@@ -249,6 +255,11 @@ a:hover {
     @media (min-width: 768px) {
         --f-carousel-slide-width: 275px;
         --f-carousel-slide-height: 620px;
+    }
+    
+    @media (min-width: 2400px) {
+        --f-button-next-pos: calc(2400px / 2 - 44px - (var(--carousel-buttons-spacing) / 2));
+        --f-button-prev-pos: calc(2400px / 2 - 44px - 6px);
     }
 }
 

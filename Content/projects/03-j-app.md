@@ -73,7 +73,11 @@ After market and user research, I started to define project goals to get a clear
 
 Scenario: The Japanese Restaurant App that has additional information like meal or ingredients description.
 
+#### Big-picture Storyboard
+
 ![Storyboard 1](/images/projects/j-app/j-app-storyboard-1.jpg)
+
+#### Close-up Storyboard
 
 ![Storyboard 2](/images/projects/j-app/j-app-storyboard-2.jpg)
 

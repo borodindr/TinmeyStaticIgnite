@@ -13,6 +13,10 @@ extension Content {
         return Int(indexString) ?? 0
     }
 
+    var displayTitle: String {
+        metadata["displayTitle"] as? String ?? title
+    }
+
     var year: String {
         metadata["year"] as! String
     }

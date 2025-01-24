@@ -1,4 +1,5 @@
 ---
+displayTitle: UPLIFT Desk
 description: CTA Buttons Redesign
 subtitle: CTA Buttons Redesign
 year: 2025
@@ -7,7 +8,7 @@ image: /images/projects/uplift-desk-cta-buttons/ud-cta-buttons-project-cover.jpg
 path: /projects/uplift-desk-cta-buttons
 index: 0
 ---
-# UPLIFT Desk
+# UPLIFT Desk CTA Buttons Redesign
 
 ![UPLIFT Desk CTA Buttons Redesign Hero](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-hero.jpg)
 
