@@ -31,12 +31,6 @@ struct HomePage: StaticLayout {
         }
         
         ProjectsList(limit: 4)
-        
-        // >>> EXAMPLES
-//        Divider()
-//        fontExamples
-//            .margin(.top, 200)
-        // <<< END
     }
 
     var titleText: some HTML {
@@ -45,7 +39,7 @@ struct HomePage: StaticLayout {
     }
 
     var descriptionText: some HTML {
-        Text("Hey, I’m Katya Tinmey, a UI+UX designer with over 8 years of design experience, currently focused on redesigning an intuitive e-commerce website for B2B and B2C users at UPLIFT Desk. Based in Austin, Texas.")
+        Text("Hey, I’m Katya Tinmey, a UI+UX designer with over 9 years of design experience, currently focused on redesigning an intuitive e-commerce website for B2B and B2C users at UPLIFT Desk. Based in Austin, Texas.")
             .font(.bodyExtraLarge)
             .margin(.top, 40)
             .style("margin-left: auto")
@@ -57,7 +51,12 @@ struct HomePage: StaticLayout {
         Section {
             CTAButton("Get in touch", target: "mailto:katya@tinmey.com", style: .primary)
             
-            CTAButton("See resume", target: "", style: .secondary)
+            CTAButton(
+                "See resume",
+                target: "https://drive.google.com/file/d/1tOF5KL3jzmwk_34jPq-zoLlAziTItSA_/view",
+                style: .secondary,
+                openInNewTab: true
+            )
         }
         .style("display: flex")
         .style("justify-content: center")
@@ -66,38 +65,5 @@ struct HomePage: StaticLayout {
         .style("column-gap: 80px")
         .style("row-gap: 24px")
         .margin(.top, 64)
-    }
-}
-
-extension HomePage {
-    var fontExamples: some HTML {
-        Group {
-            Text("👷‍♂️ 🏗️ 🚧 Playground")
-                .font(.title1)
-                .margin(.bottom, 50)
-            Section {
-                Group {
-                    Text("Fonts")
-                        .font(.title3)
-                        .margin(.bottom, 30)
-                    ForEach(Font.Style.allCases) { font in
-                        Text("Example of \(font.rawValue)")
-                            .font(font)
-                    }
-                }
-                
-                Group {
-                    Text("Font weight")
-                        .font(.title3)
-                        .margin(.bottom, 30)
-                    ForEach(Font.Weight.allCases) { fontWeight in
-                        Text("Example of \(fontWeight) (\(fontWeight.rawValue))")
-                            .fontWeight(fontWeight)
-                    }
-                }
-            }
-        }
-        .horizontalAlignment(.center)
-        .class("container")
     }
 }

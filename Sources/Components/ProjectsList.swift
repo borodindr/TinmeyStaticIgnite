@@ -145,7 +145,9 @@ struct ProjectsList: HTML {
             "prototyping",
             "interaction design (IxD)",
             "information architecture (ia)",
-            "accessibility (a11y)"
+            "accessibility (a11y)",
+            "iconography",
+            "typography"
         ]
     }
 }

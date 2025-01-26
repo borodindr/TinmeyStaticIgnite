@@ -13,13 +13,15 @@ struct CTAButton: HTML, BlockHTML {
     var target: String
     var style: Style = .primary
     var id: String = UUID().uuidString
+    var openInNewTab: Bool
     
     var columnWidth: ColumnWidth = .automatic
     
-    init(_ title: String, target: String, style: Style = .primary) {
+    init(_ title: String, target: String, style: Style = .primary, openInNewTab: Bool = false) {
         self.title = title
         self.target = target
         self.style = style
+        self.openInNewTab = openInNewTab
     }
     
     var body: some HTML {
@@ -44,6 +46,7 @@ struct CTAButton: HTML, BlockHTML {
                         .foregroundStyle(foregroundColor)
                 }
         }
+        .target(openInNewTab ? .blank : .default)
         .class("cta")
     }
 

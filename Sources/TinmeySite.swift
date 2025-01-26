@@ -15,7 +15,7 @@ struct IgniteWebsite {
 }
 
 struct TinmeySite: Site {
-    static var baseURL: URL { URL(static: "https://7fe549dd31391a.lhr.life") }
+    static var baseURL: URL { URL(static: "https://6cecf42beb6363.lhr.life") }
 //    static var baseURL: URL { URL(static: "https://www.tinmey.com") }
     
     var author = "Katya Tinmey"
@@ -40,15 +40,3 @@ struct TinmeySite: Site {
         ProjectLayout()
     }
 }
-
-/*
- 3. Choose images for each page when sharing
- 4. Choose description for each page when sharing
- 
- og:title - page title. Takes from Page object
- og:type - doesn't exist now
- og:URL - current URL. done
- og:image - Takes from Page object. need to choose
- og:description - Takes from Page object. need to choose
- 
- */

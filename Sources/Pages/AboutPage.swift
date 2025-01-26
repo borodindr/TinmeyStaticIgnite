@@ -33,7 +33,8 @@ struct AboutPage: StaticLayout {
             .margin(.bottom, 100)
             
             Section {
-                Image("/images/about/about-me.jpg", description: "Photo of Katya Tinmey")
+                Image("/images/og-image.jpg", description: "Photo of Katya Tinmey")
+                    .resizable()
                     .frame(maxHeight: 390)
                     .containerRelativeFrame(.center)
                     .margin(.bottom, 40)

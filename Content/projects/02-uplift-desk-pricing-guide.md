@@ -36,6 +36,6 @@ This process ensured a user-friendly interface that simplifies product explorati
 
 ![Pricing Guide for UPLIFT Spaces Wall System](/images/projects/uplift-desk-pricing-guide/ud-pricing-guide-for-uplift-spaces-wall-system.jpg)
 
-## Component Library
+### Component Library
 
 ![Pricing Guide Component Library](/images/projects/uplift-desk-pricing-guide/ud-pricing-guide-component-library.jpg)

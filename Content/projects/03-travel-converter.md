@@ -5,7 +5,7 @@ year: 2023
 tags: mobile design
 image: /images/projects/travel-converter/travel-converter-project-cover.jpg
 path: /projects/travel-converter
-index: 4
+index: 2
 ---
 # US Travel Unit Converter
 
@@ -23,12 +23,12 @@ Duration: 2 months (Oct – Nov. 2023).
 
 [Download App in Apple Store](https://apps.apple.com/us/app/us-travel-unit-converter/id1625794629)
  
-## Challenges
+### Challenges
 Individuals arriving in the USA from other countries often face the challenge of adapting to a different unit measurement system. Instead of Celsius, there's a need to navigate Fahrenheit; meters are swapped for feet, and milliliters for fl ounces, among other changes.
 
 Many available applications for these conversions were either overly complex or inconvenient. As a recent immigrant and primary user, I took on the task of developing a solution with enthusiasm.
 
-## Main Screen Functionality
+### Main Screen Functionality
 
 My goal was to put the following on one main screen: 
 
@@ -40,19 +40,19 @@ My goal was to put the following on one main screen: 
 
 ![Main Screen Functionality](/images/projects/travel-converter/travel-converter-functionality.jpg)
 
-## Dark and Light Modes
+### Dark and Light Modes
 
 For this app, I chose colors that are associated with travel, namely blue and purple. I also checked that the combination of background and accent colors was in accordance with the color contrast checker.
 
 ![Dark and Light Modes](/images/projects/travel-converter/travel-converter-dark-and-light-modes.jpg)
 
-## Branding and UI System
+### Branding and UI System
 
 In the logo, my aim was to convey two concepts seamlessly: the conversion of fundamental empirical/metric values and the essence of travel.
 
 ![Branding and UI System](/images/projects/travel-converter/travel-converter-branding-and-ui-system.jpg)
 
-## High-fidelity designs
+### High-fidelity designs
 
 ![High-fidelity designs](/images/projects/travel-converter/travel-converter-high-fidelity-1.jpg)
 

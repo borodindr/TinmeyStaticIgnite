@@ -21,7 +21,7 @@ Duration: 1 month (Dec – Jan 2025)
 
 After 15 years in the market, the company is finally in a position to establish the core elements of its UI system, including the CTA buttons, which were overlooked during its growth as new pages and elements were quickly created on the go without a consistent style or structure.
 
-## What Are Call-to-Action (CTA) and Why Do They Matter
+### What Are Call-to-Action (CTA) and Why Do They Matter
 
 Buttons are interactive elements that, when clicked, trigger a desired action. They are essential for guiding users through the customer journey, from product exploration to checkout.
 
@@ -29,7 +29,7 @@ In digital marketing, buttons are often used as CTAs (Calls to Action) to encour
 
 ![What are CTA buttons](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-what-are-ctas.jpg)
 
-## Why Accessibility + Design Matter
+### Why Accessibility + Design Matter
 
 Buttons and links are crucial for conversions.
 
@@ -45,7 +45,7 @@ Think of your website as a high-performance machine.
 
 Every extra click, confusing element, or inaccessible design? It’s sand in the gears.
 
-## UPLIFT Desk vs Competitors Research
+### UPLIFT Desk vs Competitors Research
 
 **Problems Identified Through Visual Research**
 

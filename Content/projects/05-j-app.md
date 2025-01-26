@@ -5,7 +5,7 @@ year: 2023
 tags: UI/UX
 image: /images/projects/j-app/j-app-project-cover.jpg
 path: /projects/j-app
-index: 2
+index: 4
 ---
 # J•App
 
@@ -27,9 +27,9 @@ Duration: 5 months (Oct – Nov. 2023)
 2. High-quality photos, detailed description which includes the way of cooking and full list of ingredients save users from any confusion.
 3. Icons showing allergens, types of meat, spiciness levels save users from any surprises and add smoothness to the user experience.
 
-[**Figma Prototype**]()
+[**Figma Prototype**](https://www.figma.com/proto/M3u9RY5UnCR6SqZjnlySc9?node-id=0:1)
 
-## Steps
+### Steps
 
 ![Steps](/images/projects/j-app/j-app-steps.jpg)
 
