@@ -19,8 +19,6 @@ struct FillContainer<Content: HTML>: HTML {
             content
                 .class("container")
         }
-//        .padding(.top, 80)
-//        .padding(.bottom, 100)
         .background(.olive)
     }
 }

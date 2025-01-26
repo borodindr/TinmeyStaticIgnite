@@ -47,6 +47,7 @@ struct SiteLayout: Layout {
                 // --- Social media tags
                 
                 MetaTag(property: "og:site_name", content: configuration.name)
+                MetaTag(property: "og:type", content: "website")
 
                 // Uncomment to take image from page.
                 // if let image = page.image {
@@ -55,7 +56,8 @@ struct SiteLayout: Layout {
                 //     MetaTag(property: "twitter:image", content: imageURL)
                 // }
 
-                let imageURL = TinmeySite.baseURL.appending(path: "/images/og-image.jpg")
+                // Currently, using same image for every page.
+                let imageURL = TinmeySite.baseURL.appending(path: "/images/about/about.jpg")
                 MetaTag(property: "og:image", content: imageURL)
                 MetaTag(property: "twitter:image", content: imageURL)
 
@@ -78,9 +80,6 @@ struct SiteLayout: Layout {
                 // --- Custom tags
                 
                 // Meta Tags
-                // OpenGraph
-                // revisit: https://rankmath.com/kb/open-graph-meta-tags/#og-type
-                MetaTag(property: "og:type", content: "website")
                 // jquery
                 Script(file: "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js")
                 // carousel
@@ -95,9 +94,6 @@ struct SiteLayout: Layout {
                 
                 // local styles
                 MetaLink(href: "/css/styles-v1.css", rel: .stylesheet)
-                
-//                MetaTag(property: "og:description", content: page.description)
-//                MetaTag(name: "twitter:description", content: page.description)
             }
             
             HTMLBody {
@@ -110,9 +106,10 @@ struct SiteLayout: Layout {
     }
 
     var pageDescription: String {
+        // Currently, using same description for every page.
         "Hi, I’m Katya Tinmey, a UI+UX designer with over 8 years. Based in Austin, Texas."
         
-        // Uncomment t take description from pages.
+        // Uncomment to take description from pages.
 //        let pathComponents = page.url.pathComponents
 //        if pathComponents.count > 2 {
 //            let name = pathComponents.last!

@@ -21,11 +21,8 @@ struct AboutPage: StaticLayout {
         Section {
             GradientContainer {
                 Section {
-                    Text("How I got here and what I stand for")
-                        .margin(.bottom, 48)
-                        .font(.title1)
-                    Text("Hey, I’m Katya Tinmey.")
-                        .font(.bodyExtraLarge)
+                    header
+                    subtitle
                 }
                 .horizontalAlignment(.center)
                 .padding(.vertical, 120)
@@ -33,44 +30,8 @@ struct AboutPage: StaticLayout {
             .margin(.bottom, 100)
             
             Section {
-                Image("/images/og-image.jpg", description: "Photo of Katya Tinmey")
-                    .resizable()
-                    .frame(maxHeight: 390)
-                    .containerRelativeFrame(.center)
-                    .margin(.bottom, 40)
-                
-                Text(
-                """
-                I was born and raised in the snowy mountains of Siberia (Republic of Tuva) and now call the sunny, vibrant city of Austin, Texas, home.
-                """
-                )
-                Text(
-                """
-                My curiosity about people and creativity led me to earn a Master’s degree in Communication Design, travel to different parts of the world, and learn how design connects with the human experience. Over the years, I’ve worked as a book cover designer, UX designer, brand designer, and web designer, gaining experience with all kinds of clients, budgets, and goals. 
-                """
-                )
-                Text(
-                """
-                I approach design with a mix of bold ideas, attention to detail, and a playful attitude. My goal is to create work that connects with people, makes them curious, and leaves an impression.
-                """
-                )
-                Text(
-                """
-                When I’m not designing, I’m probably drinking matcha and drawing in local book store, walking my dogs, or traveling the world—always finding ways to stay creative and active.
-                """
-                )
-                .margin(.bottom, 32)
-                
-                Text(
-                """
-                Available for freelance. 
-                """
-                )
-                Text(markdown:
-                """
-                [katya@tinmey.com](mailto:katya@tinmey.com)
-                """
-                )
+                aboutImage
+                mainText
             }
             .class("container")
             .class("main-text")
@@ -104,7 +65,54 @@ struct AboutPage: StaticLayout {
         }
         .class("about")
     }
+    
+    var header: some HTML {
+        Text("How I got here and what I stand for")
+            .margin(.bottom, 48)
+            .font(.title1)
+    }
+    
+    var subtitle: some HTML {
+        Text("Hey, I’m Katya Tinmey.")
+            .font(.bodyExtraLarge)
+    }
 
+    var aboutImage: some HTML {
+        Image("/images/about/about.jpg", description: "Photo of Katya Tinmey")
+            .resizable()
+            .frame(maxHeight: 390)
+            .containerRelativeFrame(.center)
+            .margin(.bottom, 40)
+    }
+    
+    @HTMLBuilder
+    var mainText: some HTML {
+        Text(
+        """
+        I was born and raised in the snowy mountains of Siberia (Republic of Tuva) and now call the sunny, vibrant city of Austin, Texas, home.
+        """
+        )
+        Text(
+        """
+        My curiosity about people and creativity led me to earn a Master’s degree in Communication Design, travel to different parts of the world, and learn how design connects with the human experience. Over the years, I’ve worked as a book cover designer, UX designer, brand designer, and web designer, gaining experience with all kinds of clients, budgets, and goals. 
+        """
+        )
+        Text(
+        """
+        I approach design with a mix of bold ideas, attention to detail, and a playful attitude. My goal is to create work that connects with people, makes them curious, and leaves an impression.
+        """
+        )
+        Text(
+        """
+        When I’m not designing, I’m probably drinking matcha and drawing in local book store, walking my dogs, or traveling the world—always finding ways to stay creative and active.
+        """
+        )
+        .margin(.bottom, 32)
+        
+        Text("Available for freelance.")
+        Text(markdown:"[katya@tinmey.com](mailto:katya@tinmey.com)")
+    }
+    
     var cardsList: some HTML {
         Section {
             ForEach(cards) {
@@ -149,7 +157,6 @@ struct AboutPage: StaticLayout {
         .style("flex-grow: 1")
         .style("flex-shrink: 0")
         .style("flex-basis: 30%")
-//        .style("display: flex")
         .style("flex-direction: column")
         
     }
