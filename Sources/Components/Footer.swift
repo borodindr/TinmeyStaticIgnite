@@ -12,12 +12,22 @@ struct Footer: HTML {
         Section {
             Text("Designed with care by me.")
                 .margin(.bottom, 0)
-            Text(markdown:
-                "And brought to life by [Dmitry Borodin](https://www.dmitry-borodin.com)."
-            )
-            Text(markdown:
-                "Let’s connect: [LinkedIn](https://www.linkedin.com/in/katyatinmey/) | [Email](mailto:katya@tinmey.com)"
-            )
+            Text {
+                "And brought to life by "
+                Link("Dmitry Borodin", target: "https://www.dmitry-borodin.com")
+                    .role(.dark)
+                    .target(.blank)
+                "."
+            }
+            Text {
+                "Let’s connect: "
+                Link("LinkedIn", target: "https://www.linkedin.com/in/katyatinmey/")
+                    .role(.dark)
+                    .target(.blank)
+                " | "
+                Link.email
+                    .role(.dark)
+            }
             .font(.title5)
         }
         .horizontalAlignment(.center)

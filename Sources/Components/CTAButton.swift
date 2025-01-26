@@ -35,7 +35,7 @@ struct CTAButton: HTML, BlockHTML {
                 .background(backgroundColor)
                 .customBorder(width: 2, color: .black)
                 .cornerRadius(10)
-            
+                .style("transition: border-radius 0.3s ease-out")
                 .style("display: flex")
                 .style("justify-content: center")
                 .style("align-items: center")

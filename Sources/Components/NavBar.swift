@@ -12,7 +12,7 @@ struct NavBar: HTML {
                 NavLink(target: HomePage(), context: context)
                 NavLink(target: ProjectsPage(), context: context)
                 NavLink(target: AboutPage(), context: context)
-                NavLink("Let's chat", target: "mailto:katya@tinmey.com", isSelected: false)
+                NavLink("Let's chat", target: mailto, isSelected: false)
             } logo: {
                 Text("KATYA TINMEY")
                     .fontWeight(.black)

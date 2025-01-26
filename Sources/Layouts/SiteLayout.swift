@@ -79,7 +79,8 @@ struct SiteLayout: Layout {
                 
                 // --- Custom tags
                 
-                // Meta Tags
+                // Analytics
+                Analytics(.googleAnalytics(measurementID: "G-045L1SP9MX"))
                 // jquery
                 Script(file: "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js")
                 // carousel

@@ -93,7 +93,7 @@ struct ProjectsList: HTML {
     }
 
     var ctaButton: some HTML {
-        CTAButton("Show me all projects", target: "")
+        CTAButton("Show me all projects", target: ProjectsPage().path)
             .style("display: flex")
             .style("flex-direction: column")
             .style("align-items: center")

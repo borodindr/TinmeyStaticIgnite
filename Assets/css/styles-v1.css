@@ -85,7 +85,7 @@ a:hover {
 }
 
 .project-preview {
-    transition: transform 0.3s;
+    transition: transform 0.3s ease-out;
 }
 
 .project-preview:hover {

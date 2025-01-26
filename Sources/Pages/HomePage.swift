@@ -49,7 +49,7 @@ struct HomePage: StaticLayout {
 
     var ctaButtons: some HTML {
         Section {
-            CTAButton("Get in touch", target: "mailto:katya@tinmey.com", style: .primary)
+            CTAButton("Get in touch", target: mailto, style: .primary)
             
             CTAButton(
                 "See resume",

@@ -110,7 +110,10 @@ struct AboutPage: StaticLayout {
         .margin(.bottom, 32)
         
         Text("Available for freelance.")
-        Text(markdown:"[katya@tinmey.com](mailto:katya@tinmey.com)")
+        Text {
+            Link.email
+                .role(.dark)
+        }
     }
     
     var cardsList: some HTML {
