@@ -1,14 +1,14 @@
 ---
 displayTitle: Typography in Japanese Posters
-description: A Visual journey: research and design of Japanese typography
-subtitle: A Visual journey: research and design of Japanese typography
+description: A visual journey: research and design
+subtitle: A visual journey: research and design
 year: 2019
 tags: typography
 image: /images/projects/typography-japanese-posters/j-typography-project-cover.jpg
 path: /projects/typography-in-japanese-posters
 index: 5
 ---
-# Typography in Japanese Posters
+# Typography in Japanese Posters. Research and Book
 
 ![Typography in Japanese Posters](/images/projects/typography-japanese-posters/01-japanese-typography-in-posters.jpg)
 

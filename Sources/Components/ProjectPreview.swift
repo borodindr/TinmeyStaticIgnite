@@ -56,7 +56,7 @@ struct ProjectPreview: HTML, BlockHTML {
         .horizontalAlignment(.leading)
         .style("display: flex")
         .style("flex-direction: column")
-        .style("justify-content: center")
+        .style("justify-content: top")
         .style("align-items: flex-start")
     }
 }

@@ -11,7 +11,7 @@ struct ProjectsPage: StaticLayout, HTML {
     var title = "Projects"
     var path = "/projects"
     var description: String {
-        "This is Projects page"
+        "Dive into my portfolio, featuring innovative UX design projects across web, mobile, and more. Discover how I bring ideas to life through research-driven, user-focused design."
     }
     
     var body: some HTML {

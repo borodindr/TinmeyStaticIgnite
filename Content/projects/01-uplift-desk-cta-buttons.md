@@ -1,14 +1,14 @@
 ---
 displayTitle: UPLIFT Desk
-description: CTA Buttons Redesign
-subtitle: CTA Buttons Redesign
+description: CTA buttons redesign
+subtitle: CTA buttons redesign
 year: 2025
 tags: UI/UX
 image: /images/projects/uplift-desk-cta-buttons/ud-cta-buttons-project-cover.jpg
 path: /projects/uplift-desk-cta-buttons
 index: 0
 ---
-# UPLIFT Desk CTA Buttons Redesign
+# UPLIFT Desk. CTA Buttons Redesign
 
 ![UPLIFT Desk CTA Buttons Redesign Hero](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-hero.jpg)
 
@@ -19,7 +19,7 @@ Duration: 1 month (Dec – Jan 2025)
 - Role - UX/UI Designer.
 - Tools - Figma.
 
-After 15 years in the market, the company is finally in a position to establish the core elements of its UI system, including the CTA buttons, which were overlooked during its growth as new pages and elements were quickly created on the go without a consistent style or structure.
+UPLIFT Desk aims to establish a consistent UI system, focusing on improving Call-to-Action (CTA) buttons. The current design lacks visual prominence, consistent text style, accessible colors, and uniform button shapes and states, leading to confusion and reduced conversions. The proposed solution includes bold, solid-colored primary buttons, standardized text style, accessible color schemes, consistent button shapes, and clear button states with animations to enhance user experience and conversions.
 
 ### What Are Call-to-Action (CTA) and Why Do They Matter
 

@@ -14,7 +14,7 @@ struct AboutPage: StaticLayout {
         URL(static: "/images/about/about-me.jpg")
     }
     var description: String {
-        "This is About page"
+        "Learn more about me, a UX Designer with a passion for solving complex problems through thoughtful design. Explore my journey, philosophy, and the skills that drive my work."
     }
 
     var body: some HTML {

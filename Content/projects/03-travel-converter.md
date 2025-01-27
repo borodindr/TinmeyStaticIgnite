@@ -1,13 +1,14 @@
 ---
-description: Mobile (iOS) App
-subtitle: Mobile (iOS) App
+displayTitle: US Travel Unit Converter
+description: Mobile (iOS) app design
+subtitle: Mobile (iOS) app design
 year: 2023
 tags: mobile design
 image: /images/projects/travel-converter/travel-converter-project-cover.jpg
 path: /projects/travel-converter
 index: 2
 ---
-# US Travel Unit Converter
+# US Travel Unit Converter. iOS App Design
 
 ![Travel Converter Hero](/images/projects/travel-converter/travel-converter-hero.jpg)
 

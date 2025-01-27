@@ -8,7 +8,7 @@ image: /images/projects/uplift-desk-pricing-guide/ud-pricing-guide-project-cover
 path: /projects/uplift-desk-pricing-guide
 index: 1
 ---
-# UPLIFT Desk Wall Systems
+# UPLIFT Desk. Wall Spaces Pricing Guide
 
 ![UPLIFT Desk CTA Buttons Redesign Hero](/images/projects/uplift-desk-pricing-guide/ud-pricing-guide-hero.jpg)
 

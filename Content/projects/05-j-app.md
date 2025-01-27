@@ -1,13 +1,14 @@
 ---
-description: A Japanese restaurant mobile (iOS) app
-subtitle: A Japanese restaurant mobile (iOS) app
+displayTitle: J•App
+description: A Japanese restaurant mobile (iOS) app design
+subtitle: A Japanese restaurant mobile (iOS) app design
 year: 2023
 tags: UI/UX
 image: /images/projects/j-app/j-app-project-cover.jpg
 path: /projects/j-app
 index: 4
 ---
-# J•App
+# J•App. A Japanese Restaurant mobile (iOS) App Design
 
 ![J-App Hero](/images/projects/j-app/j-app-hero.jpg)
 

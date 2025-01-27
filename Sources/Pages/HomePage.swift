@@ -8,7 +8,7 @@ struct HomePage: StaticLayout {
         URL(static: "/images/about/about-me.jpg")
     }
     var description: String {
-        "This is Home page"
+        "Explore my portfolio as a UX/UI designer based in Austin, TX. I blend user-centered design, visual creativity, research, strategy, and technology to craft seamless digital experiences."
     }
 
     var body: some HTML {
@@ -39,7 +39,7 @@ struct HomePage: StaticLayout {
     }
 
     var descriptionText: some HTML {
-        Text("Hey, I’m Katya Tinmey, a UI+UX designer with over 9 years of design experience, currently focused on redesigning an intuitive e-commerce website for B2B and B2C users at UPLIFT Desk. Based in Austin, Texas.")
+        Text("Hey, I’m Katya Tinmey, a UI+UX designer with over 9 years of design experience, currently focused on redesigning an intuitive e‑commerce website for B2B and B2C users at UPLIFT Desk. Based in Austin, Texas.")
             .font(.bodyExtraLarge)
             .margin(.top, 40)
             .style("margin-left: auto")

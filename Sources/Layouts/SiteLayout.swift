@@ -61,14 +61,13 @@ struct SiteLayout: Layout {
                 MetaTag(property: "og:image", content: imageURL)
                 MetaTag(property: "twitter:image", content: imageURL)
 
-                MetaTag(property: "og:title", content: page.title)
-                MetaTag(property: "twitter:title", content: page.title)
+                MetaTag(property: "og:title", content: pageTitle)
+                MetaTag(property: "twitter:title", content: pageTitle)
                 
                 MetaTag(property: "og:description", content: pageDescription)
                 MetaTag(name: "twitter:description", content: pageDescription)
                 
                 MetaTag(property: "og:url", content: page.url)
-                MetaTag(property: "og:type", content: "website")
 
                 if let domain = configuration.url.removingWWW {
                     MetaTag(name: "twitter:domain", content: domain)
@@ -105,33 +104,44 @@ struct SiteLayout: Layout {
             .ignorePageGutters()
         }
     }
+    
+    var pageTitle: String {
+        let pathComponents = page.url.pathComponents
+        return if pathComponents.count > 2 {
+            page.title
+        } else {
+            page.title + " | Katya Tinmey"
+        }
+    }
 
     var pageDescription: String {
         // Currently, using same description for every page.
-        "Hi, I’m Katya Tinmey, a UI+UX designer with over 8 years. Based in Austin, Texas."
+//        "Hi, I’m Katya Tinmey, a UI+UX designer with over 8 years. Based in Austin, Texas."
         
         // Uncomment to take description from pages.
-//        let pathComponents = page.url.pathComponents
-//        if pathComponents.count > 2 {
-//            let name = pathComponents.last!
-//            switch name {
-//            case "uplift-desk-cta-buttons":
-//                return "This is 1"
-//            case "uplift-desk-pricing-guide":
-//                return "This is 2"
-//            case "j-app":
-//                return "This is 3"
-//            case "acubel-holistic-practice":
-//                return "This is 4"
-//            case "travel-converter":
-//                return "This is 5"
-//                
-//            default:
-//                print("Unknown description for page \(name)")
-//                return "This is unknown"
-//            }
-//        } else {
-//            return page.description
-//        }
+        let pathComponents = page.url.pathComponents
+        if pathComponents.count > 2 {
+            let name = pathComponents.last!
+            switch name {
+            case "uplift-desk-cta-buttons":
+                return "I helped establish the core elements of the UI system, including standardizing CTA buttons, to ensure a consistent and intuitive user experience across the platform."
+            case "uplift-desk-pricing-guide":
+                return "I developed the Wall Spaces Pricing Guide, an interactive tool that helps customers easily configure product pricing based on size, type, material, and features, providing clear information to support informed decisions and a smooth shopping experience."
+            case "travel-converter":
+                return "I developed a new iOS app for seamless conversion between imperial and metric units, addressing the challenges faced by immigrants and tourists adjusting to different measurement systems. "
+            case "acubel-holistic-practice":
+                return "I developed a fully responsive website for a traditional Chinese medicine clinic, transforming a basic landing page into a modern site optimized for both desktop and mobile, with design elements that align with the clinic's branding."
+            case "j-app":
+                return "I developed the 'Food Guide' feature for the J•App, offering detailed dish descriptions, ingredient lists, high-quality photos, and icons for allergens, meat types, and spiciness, improving the user experience and removing confusion when ordering Japanese cuisine."
+            case "typography-in-japanese-posters":
+                return "I spent a year studying Japanese typography for my Master’s thesis at HSE School of Art and Design (2019), identifying six key principles. This led to a book, a successful defense, and a grant from the Ishibashi Foundation, allowing me to continue my research in Japan, where I spent three months interviewing experts in 2022."
+                
+            default:
+                print("Unknown description for page \(name)")
+                return "This is unknown"
+            }
+        } else {
+            return page.description
+        }
     }
 }
