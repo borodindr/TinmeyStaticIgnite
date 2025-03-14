@@ -6,7 +6,7 @@ year: 2025
 tags: UI/UX
 image: /images/projects/uplift-desk-cta-buttons/ud-cta-buttons-project-cover.jpg
 path: /projects/uplift-desk-cta-buttons
-index: 0
+index: 2
 ---
 # UPLIFT Desk. CTA Buttons Redesign
 

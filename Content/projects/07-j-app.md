@@ -6,7 +6,7 @@ year: 2023
 tags: UI/UX
 image: /images/projects/j-app/j-app-project-cover.jpg
 path: /projects/j-app
-index: 4
+index: 6
 ---
 # J•App. A Japanese Restaurant mobile (iOS) App Design
 

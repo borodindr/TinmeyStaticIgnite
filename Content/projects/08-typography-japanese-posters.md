@@ -6,7 +6,7 @@ year: 2019
 tags: typography
 image: /images/projects/typography-japanese-posters/j-typography-project-cover.jpg
 path: /projects/typography-in-japanese-posters
-index: 5
+index: 7
 ---
 # Typography in Japanese Posters. Research and Book
 

@@ -18,7 +18,7 @@ let mailto = "mailto:katya@tinmey.com?subject=Seeking collaboration"
 
 struct TinmeySite: Site {
 //    static var baseURL: URL { URL(static: "https://6cecf42beb6363.lhr.life") }
-    static var baseURL: URL { URL(static: "https://www.tinmey.com") }
+    static var baseURL: URL { URL(static: "https://tinmey.com") }
     
     var author = "Katya Tinmey"
     var titleSuffix = " | Katya Tinmey"

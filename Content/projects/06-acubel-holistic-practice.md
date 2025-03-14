@@ -6,7 +6,7 @@ year: 2024
 tags: web design
 image: /images/projects/acubel-holistic-practice/acubel-holistic-practice-project-cover.jpg
 path: /projects/acubel-holistic-practice
-index: 3
+index: 5
 ---
 # Acubel Holistic Practice. Website Design
 
