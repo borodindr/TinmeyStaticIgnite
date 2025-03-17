@@ -115,10 +115,6 @@ struct SiteLayout: Layout {
     }
 
     var pageDescription: String {
-        // Currently, using same description for every page.
-//        "Hi, I’m Katya Tinmey, a UI+UX designer with over 8 years. Based in Austin, Texas."
-        
-        // Uncomment to take description from pages.
         let pathComponents = page.url.pathComponents
         if pathComponents.count > 2 {
             let name = pathComponents.last!
@@ -136,9 +132,15 @@ struct SiteLayout: Layout {
             case "typography-in-japanese-posters":
                 return "I spent a year studying Japanese typography for my Master’s thesis at HSE School of Art and Design (2019), identifying six key principles. This led to a book, a successful defense, and a grant from the Ishibashi Foundation, allowing me to continue my research in Japan, where I spent three months interviewing experts in 2022."
                 
+            case "uplift-desk-ui-library":
+                return "Developed a comprehensive and accessible UI Library in Figma for UPLIFT Desk, improving design consistency, efficiency, and collaboration."
+
+            case "uplift-desk-cart-page-redesign":
+                return "Redesigned an e-commerce cart page to enhance UX, usability, and conversion rates by streamlining checkout and reducing friction."
+
             default:
                 print("Unknown description for page \(name)")
-                return "This is unknown"
+                return "Hi, I’m Katya Tinmey, a UI+UX designer with over 8 years. Based in Austin, Texas."
             }
         } else {
             return page.description
