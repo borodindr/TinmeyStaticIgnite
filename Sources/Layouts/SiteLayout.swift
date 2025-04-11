@@ -93,7 +93,7 @@ struct SiteLayout: Layout {
                 MetaLink(href: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css", rel: .stylesheet)
                 
                 // local styles
-                MetaLink(href: "/css/styles-v1.css", rel: .stylesheet)
+                MetaLink(href: "/css/styles-v2.css", rel: .stylesheet)
             }
             
             HTMLBody {

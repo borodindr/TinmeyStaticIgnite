@@ -66,7 +66,6 @@ struct CoversCarousel: HTML {
                 }
                 .horizontalAlignment(.leading)
             }
-            .frame(maxWidth: 350)
         }
         .class("f-carousel__slide")
     }

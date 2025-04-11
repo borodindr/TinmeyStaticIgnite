@@ -50,13 +50,13 @@ struct HomePage: StaticLayout {
     var ctaButtons: some HTML {
         Section {
             CTAButton("Get in touch", target: mailto, style: .primary)
-            
-            CTAButton(
-                "See resume",
-                target: "https://drive.google.com/file/d/1tOF5KL3jzmwk_34jPq-zoLlAziTItSA_/view",
-                style: .secondary,
-                openInNewTab: true
-            )
+            CTAButton("About", target: AboutPage().path, style: .secondary)
+//            CTAButton(
+//                "See resume",
+//                target: "https://drive.google.com/file/d/1tOF5KL3jzmwk_34jPq-zoLlAziTItSA_/view",
+//                style: .secondary,
+//                openInNewTab: true
+//            )
         }
         .style("display: flex")
         .style("justify-content: center")

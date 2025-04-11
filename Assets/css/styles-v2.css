@@ -79,8 +79,10 @@ a:hover {
 }
 
 .cta {
+    min-width: 260px;
     @media (max-width: 767px) {
         width: 100%;
+        min-width: 0;
     }
 }
 
