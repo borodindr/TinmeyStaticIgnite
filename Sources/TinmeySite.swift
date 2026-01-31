@@ -17,14 +17,11 @@ struct Website {
 let mailto = "mailto:katya@tinmey.com?subject=Seeking collaboration"
 
 struct TinmeySite: Site {
-//    static var baseURL: URL { URL(static: "https://6cecf42beb6363.lhr.life") }
-    static var baseURL: URL { URL(static: "https://tinmey.com") }
-    
-    var author = "Katya Tinmey"
-    var titleSuffix = " | Katya Tinmey"
-    var name = "Katya Tinmey"
-    var url = baseURL
-    var homePage = HomePage()
+    var author: String { "Katya Tinmey" }
+    var titleSuffix: String { " | Katya Tinmey" }
+    var name: String { "Katya Tinmey" }
+    var url: URL { URL(static: "https://tinmey.com") }
+    var homePage: some StaticPage { HomePage() }
     var feedConfiguration: FeedConfiguration? {
         nil
     }
@@ -34,9 +31,9 @@ struct TinmeySite: Site {
     var layout: some Layout {
         SiteLayout()
     }
-    var darkTheme: Theme? = nil
-    var lightTheme: Theme? = SiteTheme()
-    var favicon: URL? = URL(static: "images/favicon.svg")
+    var darkTheme: Theme? { nil }
+    var lightTheme: Theme? { SiteTheme() }
+    var favicon: URL? { URL(static: "images/favicon.svg") }
     var staticPages: [any StaticPage] {
         ProjectsListPage()
         AboutPage()
