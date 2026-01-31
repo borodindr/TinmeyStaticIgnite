@@ -7,11 +7,13 @@
 
 import Ignite
 
-struct AboutPage: StaticLayout {
+struct AboutPage: StaticPage {
+    @Environment(\.site) private var site
+    
     var title: String = "About"
     var path: String = "/about"
     var image: URL? {
-        URL(static: "/images/about/about-me.jpg")
+        site.url.appending(path: "/images/about/about.jpg")
     }
     var description: String {
         "Learn more about me, a UX Designer with a passion for solving complex problems through thoughtful design. Explore my journey, philosophy, and the skills that drive my work."
@@ -77,11 +79,11 @@ struct AboutPage: StaticLayout {
             .font(.bodyExtraLarge)
     }
 
-    var aboutImage: some HTML {
+    var aboutImage: some InlineElement {
         Image("/images/about/about.jpg", description: "Photo of Katya Tinmey")
             .resizable()
             .frame(maxHeight: 390)
-            .containerRelativeFrame(.center)
+            .horizontalAlignment(.center)
             .margin(.bottom, 40)
     }
     
@@ -122,12 +124,12 @@ struct AboutPage: StaticLayout {
                 cardView($0)
             }
         }
-        .style("display: flex")
-        .style("flex-wrap: wrap")
-        .style("flex-direction: row")
-        .style("justify-content: center")
-        .style("align-items: flex-start")
-        .style("gap: 24px")
+        .style(.display, "flex")
+        .style(.flexWrap, "wrap")
+        .style(.flexDirection, "row")
+        .style(.justifyContent, "center")
+        .style(.alignItems, "flex-start")
+        .style(.gap, "24px")
         .margin(.top, 80)
     }
     
@@ -135,8 +137,8 @@ struct AboutPage: StaticLayout {
         Section {
             Section {
                 Text(card.number)
-                    .style("font-size: 48px")
-                    .style("line-height: 60px")
+                    .style(.fontSize,"48px")
+                    .style(.lineHeight, "60px")
                     .fontWeight(.black)
                     .foregroundStyle(.olive)
                     .margin(.bottom, 16)
@@ -157,11 +159,10 @@ struct AboutPage: StaticLayout {
         .padding(16)
         .frame(height: 300)
         .class("process-card")
-        .style("flex-grow: 1")
-        .style("flex-shrink: 0")
-        .style("flex-basis: 30%")
-        .style("flex-direction: column")
-        
+        .style(.flexGrow, "1")
+        .style(.flexShrink, "0")
+        .style(.flexBasis, "30%")
+        .style(.flexDirection, "column")
     }
 
     var cards: [Card] {

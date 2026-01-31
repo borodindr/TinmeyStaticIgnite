@@ -8,7 +8,7 @@
 import Ignite
 import Markdown
 
-struct CustomMarkdownToHTML: MarkdownRenderer, MarkupVisitor {
+struct CustomMarkdownToHTML: ArticleRenderer, MarkupVisitor {
     var renderer: MarkdownToHTML
     
     var title: String {
@@ -27,17 +27,8 @@ struct CustomMarkdownToHTML: MarkdownRenderer, MarkupVisitor {
         renderer.removeTitleFromBody
     }
     
-    var metadata: [String : String] {
-        renderer.metadata
-    }
-    
     init(markdown: String, removeTitleFromBody: Bool) {
         self.renderer = MarkdownToHTML(markdown: markdown, removeTitleFromBody: removeTitleFromBody)
-        self.renderer.description = ""
-    }
-    
-    init(url: URL, removeTitleFromBody: Bool) throws {
-        self.renderer = try MarkdownToHTML(url: url, removeTitleFromBody: removeTitleFromBody)
         self.renderer.description = ""
     }
     

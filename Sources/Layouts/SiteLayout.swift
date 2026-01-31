@@ -2,116 +2,40 @@ import Foundation
 import Ignite
 
 struct SiteLayout: Layout {
-    @Environment(\.siteConfiguration) private var configuration
-    @Environment(\.content) var content
-
-    var body: some HTML {
-        HTMLDocument {
-            HTMLHead {
-                // --- Standard tags
-                MetaTag.utf8
-                MetaTag.flexibleViewport
-
-                if page.description.isEmpty == false {
-                    MetaTag(name: "description", content: page.description)
-                }
-
-                if configuration.author.isEmpty == false {
-                    MetaTag(name: "author", content: configuration.author)
-                }
-
-                MetaTag.generator
-                Title(page.title)
-
-                if configuration.useDefaultBootstrapURLs == .localBootstrap {
-                    MetaLink.standardCSS
-                } else if configuration.useDefaultBootstrapURLs == .remoteBootstrap {
-                    MetaLink.remoteIconCSS
-                }
-
-                if configuration.builtInIconsEnabled == .localBootstrap {
-                    MetaLink.iconCSS
-                } else if configuration.builtInIconsEnabled == .remoteBootstrap {
-                    MetaLink.remoteIconCSS
-                }
-
-                MetaLink(href: "/css/themes.min.css", rel: .stylesheet)
-                MetaLink(href: "/css/media-queries.min.css", rel: .stylesheet)
-
-                MetaLink(href: page.url, rel: "canonical")
-
-                if let favicon = configuration.favicon {
-                    MetaLink(href: favicon, rel: .icon)
-                }
-                
-                // --- Social media tags
-                
-                MetaTag(property: "og:site_name", content: configuration.name)
-                MetaTag(property: "og:type", content: "website")
-
-                // Uncomment to take image from page.
-                // if let image = page.image {
-                //     let imageURL = TinmeySite.baseURL.appending(path: image.absoluteString)
-                //     MetaTag(property: "og:image", content: imageURL)
-                //     MetaTag(property: "twitter:image", content: imageURL)
-                // }
-
-                // Currently, using same image for every page.
-                let imageURL = TinmeySite.baseURL.appending(path: "/images/about/about.jpg")
-                MetaTag(property: "og:image", content: imageURL)
-                MetaTag(property: "twitter:image", content: imageURL)
-
-                MetaTag(property: "og:title", content: pageTitle)
-                MetaTag(property: "twitter:title", content: pageTitle)
-                
-                MetaTag(property: "og:description", content: pageDescription)
-                MetaTag(name: "twitter:description", content: pageDescription)
-                
-                MetaTag(property: "og:url", content: page.url)
-
-                if let domain = configuration.url.removingWWW {
-                    MetaTag(name: "twitter:domain", content: domain)
-                }
-
-                MetaTag(name: "twitter:card", content: "summary_large_image")
-                MetaTag(name: "twitter:dnt", content: "on")
-                
-                // --- Custom tags
-                
-                // Analytics
-                Analytics(.googleAnalytics(measurementID: "G-045L1SP9MX"))
-                // jquery
-                Script(file: "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js")
-                // carousel
-                Script(file: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.umd.js")
-                MetaLink(href: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.css", rel: .stylesheet)
-                // autoplay
-                Script(file: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.autoplay.umd.js")
-                MetaLink(href: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.autoplay.css", rel: .stylesheet)
-                // fancybox
-                Script(file: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js")
-                MetaLink(href: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css", rel: .stylesheet)
-                
-                // local styles
-                MetaLink(href: "/css/styles-v2.css", rel: .stylesheet)
-            }
-            
-            HTMLBody {
-                NavBar()
-                Group(page.body)
-                Footer()
-            }
-            .ignorePageGutters()
-        }
-    }
+    @Environment(\.page) private var page
     
-    var pageTitle: String {
-        let pathComponents = page.url.pathComponents
-        return if pathComponents.count > 2 {
-            page.title
-        } else {
-            page.title + " | Katya Tinmey"
+    var body: some Document {
+        Head {
+            // --- Social media tags
+            
+            MetaTag(property: "og:type", content: "website") // Need this?
+            
+            // --- Custom tags
+            
+            // Analytics
+            Analytics(.googleAnalytics(measurementID: "G-045L1SP9MX"))
+            // jquery
+            Script(file: "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js")
+            // carousel
+            Script(file: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.umd.js")
+            MetaLink(href: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.css", rel: .stylesheet)
+            // autoplay
+            Script(file: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.autoplay.umd.js")
+            MetaLink(href: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/carousel/carousel.autoplay.css", rel: .stylesheet)
+            // fancybox
+            Script(file: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js")
+            MetaLink(href: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css", rel: .stylesheet)
+            
+            // local styles
+            MetaLink(href: "/css/styles-v3.css", rel: .stylesheet)
         }
+        
+        Body {
+            NavBar()
+            Group(content.body)
+            Footer()
+        }
+        .ignorePageGutters()
     }
 
     var pageDescription: String {

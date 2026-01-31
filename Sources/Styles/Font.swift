@@ -1,52 +1,24 @@
 import Ignite
 
-@MainActor
-protocol FontDecoration: HTML {
-    func fontWeight(_ newWeight: Font.Weight) -> Self
-}
-
-extension FontDecoration {
-    func font(_ customFont: FontStyle) -> Self {
+extension InlineElement {
+    func font(_ customFont: FontStyle) -> some InlineElement {
         self
-            .fontSize(customFont.size)
-            .fontStyle(customFont.style)
+            .style(.fontSize, customFont.size)
+            .style(.fontStyle, customFont.style.value)
             .fontWeight(customFont.weight)
-            .fontHeight(customFont.height)
-            .fontTextTransform(customFont.transform)
-    }
-    
-    func fontSize(_ size: String) -> Self {
-        style("font-size: \(size)")
-    }
-    
-    func fontStyle(_ newStyle: FontStyle.Style) -> Self {
-        style("font-style: \(newStyle.value)")
-    }
-    
-    func fontHeight(_ newHeight: String) -> Self {
-        style("line-height: \(newHeight)")
-    }
-    
-    func fontTextTransform(_ newTransform: FontStyle.TextTransform) -> Self {
-        style("text-transform: \(newTransform.value)")
-    }
-}
-
-extension Text: FontDecoration {
-    func fontWeight(_ newWeight: Font.Weight) -> Self {
-        style("font-weight: \(newWeight.rawValue)")
-    }
-}
-
-extension Link: FontDecoration {
-    func fontWeight(_ newWeight: Font.Weight) -> Self {
-        style("font-weight: \(newWeight.rawValue)")
+            .style(.lineHeight, customFont.height)
+            .style(.textTransform, customFont.transform.value)
     }
 }
 
 extension HTML {
-    func customBorder(width: Int, color: Color?) -> Self {
-        style("border: \(width)px solid \(color?.description ?? "transparent")")
+    func font(_ customFont: FontStyle) -> some HTML {
+        self
+            .style(.fontSize, customFont.size)
+            .style(.fontStyle, customFont.style.value)
+            .fontWeight(customFont.weight)
+            .style(.lineHeight, customFont.height)
+            .style(.textTransform, customFont.transform.value)
     }
 }
 
@@ -147,12 +119,16 @@ extension FontStyle {
         FontStyle(size: 18, weight: .semibold, transform: .uppercase)
     }
     
+    static var bodySmall: Self {
+        FontStyle(size: 18, height: 30)
+    }
+    
     static var bodyMedium: Self {
-        FontStyle(size: 20, height: 26)
+        FontStyle(size: 22, height: 34)
     }
     
     static var bodyLarge: Self {
-        FontStyle(size: 24, height: 32)
+        FontStyle(size: 28, height: 40)
     }
     
     static var bodyExtraLarge: Self {

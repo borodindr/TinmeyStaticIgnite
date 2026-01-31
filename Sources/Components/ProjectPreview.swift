@@ -8,55 +8,55 @@
 import Foundation
 import Ignite
 
-struct ProjectPreview: HTML, BlockHTML {
-    var content: Content
+struct ProjectPreview: HTML {
+    var article: Article
     
-    var columnWidth: ColumnWidth = .automatic
-    
-    init(content: Content) {
-        self.content = content
+    init(article: Article) {
+        self.article = article
     }
     
     var body: some HTML {
-        Link(target: content.path) {
-            if let image = content.image {
-                Image(image, description: "\(content.title) project image")
+        Link(target: article.path) {
+            if let image = article.image {
+                Image(image, description: "\(article.title) project image")
                     .resizable()
                     .cornerRadius(16)
                     .margin(.bottom, 16)
             }
             
-            Text(content.tags.joined(separator: ", "))
-                .font(.title5)
-                .margin(.bottom, 16)
-                .padding(0)
+            if let tags = article.tags {
+                Span(tags.joined(separator: ", "))
+                    .font(.title5)
+                    .margin(.bottom, 16)
+                    .padding(0)
+            }
             
-            Text(content.year)
+            Span(article.year)
                 .font(.title5)
                 .foregroundStyle(.olive)
                 .margin(.bottom, 4)
             
-            Text(content.displayTitle)
+            Span(article.displayTitle)
                 .font(.title3)
                 .margin(.bottom, 4)
             
-            Text(content.metadata["description"] as! String)
+            Span(article.metadata["description"] as! String)
                 .margin(.bottom, 16)
             
-            Text("SEE PROJECT")
+            Span("SEE PROJECT")
                 .font(.callToActionButton)
                 .margin(.bottom, 16)
-                .style("border-bottom: 2px solid \(Color.olive.description)")
+                .style(.borderBottom, "2px solid \(Color.olive.description)")
                 .class("project-preview-cta")
         }
         .class("project-preview")
-        .style("flex-grow: 1")
-        .style("flex-shrink: 0")
-        .style("flex-basis: 40%")
+        .style(.flexGrow, "1")
+        .style(.flexShrink, "0")
+        .style(.flexBasis, "40%")
         .horizontalAlignment(.leading)
-        .style("display: flex")
-        .style("flex-direction: column")
-        .style("justify-content: top")
-        .style("align-items: flex-start")
+        .style(.display, "flex")
+        .style(.flexDirection, "column")
+        .style(.justifyContent, "top")
+        .style(.alignItems, "flex-start")
     }
 }

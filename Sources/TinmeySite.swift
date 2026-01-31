@@ -4,7 +4,7 @@ import Ignite
 @main
 struct Website {
     static func main() async {
-        let site = TinmeySite()
+        var site = TinmeySite()
 
         do {
             try await site.publish()
@@ -25,8 +25,8 @@ struct TinmeySite: Site {
     var name = "Katya Tinmey"
     var url = baseURL
     var homePage = HomePage()
-    var feedConfiguration: FeedConfiguration {
-        FeedConfiguration(mode: .disabled, contentCount: 0)
+    var feedConfiguration: FeedConfiguration? {
+        nil
     }
     var markdownRenderer: CustomMarkdownToHTML.Type {
         CustomMarkdownToHTML.self
@@ -37,11 +37,11 @@ struct TinmeySite: Site {
     var darkTheme: Theme? = nil
     var lightTheme: Theme? = SiteTheme()
     var favicon: URL? = URL(static: "images/favicon.svg")
-    var staticLayouts: [any StaticLayout] {
-        ProjectsPage()
+    var staticPages: [any StaticPage] {
+        ProjectsListPage()
         AboutPage()
     }
-    var contentLayouts: [any ContentLayout] {
-        ProjectLayout()
+    var articlePages: [any ArticlePage] {
+        ProjectPage()
     }
 }

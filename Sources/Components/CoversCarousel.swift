@@ -31,7 +31,7 @@ struct CoversCarousel: HTML {
             carouselScript
             fancyboxScript
         }
-        .style("margin-top: var(--carousel-top-margin)")
+        .style(.marginTop, "var(--carousel-top-margin)")
         .margin(.bottom, 100)
         .class("carousel-container")
     }
@@ -45,8 +45,8 @@ struct CoversCarousel: HTML {
                         .margin(.bottom, 16)
                         .class("carousel-image")
                 }
-                .customAttribute(name: "data-fancybox", value: "gallery")
-                .customAttribute(name: "data-caption", value: dataCaption(for: cover))
+                .attribute("data-fancybox", "gallery")
+                .attribute("data-caption", dataCaption(for: cover))
                 
                 Section {
                     Text(cover.tags)

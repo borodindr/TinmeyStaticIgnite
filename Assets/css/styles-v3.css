@@ -13,31 +13,67 @@ h1 {
     line-height: 60px;
 }
 
+.fs-1 {
+    font-size: 48px !important;
+    font-weight: 900;
+    line-height: 60px;
+}
+
 h2 {
-    font-size: 32px;
+    font-size: 38px;
     font-weight: 700;
-    line-height: 38px;
+    line-height: 48px;
+}
+
+.fs-2 {
+    font-size: 38px !important;
+    font-weight: 700;
+    line-height: 48px;
 }
 
 h3 {
     font-size: 24px;
     font-weight: 700;
-    line-height: 29px;
+    line-height: 32px;
+}
+
+.fs-3 {
+    font-size: 24px !important;
+    font-weight: 700;
+    line-height: 32px;
 }
 
 h4 {
     font-size: 20px;
     font-weight: 700;
-    line-height: 27px;
+    line-height: 28px;
+}
+
+.fs-4 {
+    font-size: 20px !important;
+    font-weight: 700;
+    line-height: 28px;
 }
 
 h5 {
     font-size: 16px;
     font-weight: 700;
-    line-height: normal;
+    line-height: 24px;
+}
+
+.fs-5 {
+    font-size: 16px !important;
+    font-weight: 700;
+    line-height: 24px;
 }
 
 p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+}
+
+span {
     font-size: 20px;
     font-weight: 400;
     line-height: 26px;
@@ -60,6 +96,15 @@ a:hover {
 
 .container {
     --bs-gutter-x: 40px;
+}
+
+.nav-link {
+    padding: 0px;
+}
+
+.navbar-expand-md .navbar-nav .nav-link {
+    padding-right: 0px;
+    padding-left: 0px;
 }
 
 .nav-button-dot {

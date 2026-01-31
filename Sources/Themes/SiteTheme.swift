@@ -8,7 +8,7 @@
 import Ignite
 
 struct SiteTheme: Theme {
-    static var name: String = "light"
+    var colorScheme: ColorScheme = .light
     var font: Font = .dmSans
     var xxLargeHeadingSize: LengthUnit = .px(4)
     var syntaxHighlighterTheme: HighlighterTheme { .none }

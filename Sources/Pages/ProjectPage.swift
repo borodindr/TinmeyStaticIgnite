@@ -1,23 +1,21 @@
 //
-//  File.swift
+//  ProjectLayout.swift
 //  IgniteStarter
 //
-//  Created by Dmitry Borodin on 1/6/25.
+//  Created by Dmitry Borodin on 1/15/25.
 //
 
 import Ignite
 
-struct ProjectDetails: HTML {
-    var content: Content
-    
+struct ProjectPage: ArticlePage {
     var description: String {
-        content.metadata["subtitle"] as? String ?? ""
+        article.metadata["subtitle"] as? String ?? ""
     }
     
     var body: some HTML {
         GradientContainer {
             Section {
-                Text(content.displayTitle)
+                Text(article.displayTitle)
                     .margin(.bottom, 48)
                     .font(.title1)
                 Text(description)
@@ -28,16 +26,16 @@ struct ProjectDetails: HTML {
         }
         .margin(.bottom, 40)
         Section {
-            Section(content.body)
-                .frame(maxWidth: 900)
-                .padding(.horizontal, 20)
-                .margin(.bottom, 80)
-                .class("container")
-                .class("project-content")
+            Text(article.text)
             
             addFancyboxScript
             fancyboxScript
         }
+        .class("container")
+        .class("project-content")
+        .frame(maxWidth: 900)
+        .padding(.horizontal, 20)
+        .margin(.bottom, 80)
     }
 
     func gradientContainer(content: () -> some HTML) -> some HTML {

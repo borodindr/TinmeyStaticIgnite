@@ -8,14 +8,12 @@
 import Foundation
 import Ignite
 
-struct CTAButton: HTML, BlockHTML {
+struct CTAButton: HTML {
     var title: String
     var target: String
     var style: Style = .primary
     var id: String = UUID().uuidString
     var openInNewTab: Bool
-    
-    var columnWidth: ColumnWidth = .automatic
     
     init(_ title: String, target: String, style: Style = .primary, openInNewTab: Bool = false) {
         self.title = title
@@ -26,20 +24,20 @@ struct CTAButton: HTML, BlockHTML {
     
     var body: some HTML {
         Link(target: target) {
-            Text(title)
+            Span(title)
                 .font(.callToActionButton)
                 .foregroundStyle(foregroundColor)
                 .padding(.vertical, 20)
                 .padding(.horizontal, 64)
                 .margin(.bottom, 0)
                 .background(backgroundColor)
-                .customBorder(width: 2, color: .black)
+                .border(.black, width: 2)
                 .cornerRadius(10)
-                .style("transition: border-radius 0.3s ease-out")
-                .style("display: flex")
-                .style("justify-content: center")
-                .style("align-items: center")
-                .style("gap: 10px")
+                .style(.transition, "border-radius 0.3s ease-out")
+                .style(.display, "flex")
+                .style(.justifyContent, "center")
+                .style(.alignItems, "center")
+                .style(.gap, "10px")
                 .hoverEffect { element in
                     element
                         .cornerRadius(50)

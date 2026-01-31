@@ -7,7 +7,7 @@
 
 import Ignite
 
-extension Content {
+extension Article {
     var index: Int {
         guard let indexString = metadata["index"] as? String else { return 0 }
         return Int(indexString) ?? 0

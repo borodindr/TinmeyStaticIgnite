@@ -7,9 +7,7 @@
 
 import Ignite
 
-struct WorkTools: HTML, BlockHTML {
-    var columnWidth: ColumnWidth = .automatic
-    
+struct WorkTools: HTML {
     var body: some HTML {
         Section {
             Text("Tools I use for my daily work")
@@ -24,11 +22,11 @@ struct WorkTools: HTML, BlockHTML {
                 workTool(.proCreate)
             }
             .margin(.top, 24)
-            .style("display: flex")
-            .style("flex-wrap: wrap")
-            .style("flex-direction: row")
-            .style("align-items: flex-start")
-            .style("gap: 24px")
+            .style(.display, "flex")
+            .style(.flexWrap, "wrap")
+            .style(.flexDirection, "row")
+            .style(.alignItems, "flex-start")
+            .style(.gap, "24px")
         }
         .horizontalAlignment(.center)
         .background(.white.opacity(0.4))
@@ -49,11 +47,11 @@ struct WorkTools: HTML, BlockHTML {
             .horizontalAlignment(.center)
         }
         .horizontalAlignment(.center)
-        .style("display: flex")
-        .style("flex-grow: 1")
-        .style("flex-shrink: 0")
-        .style("flex-direction: column")
-        .style("justify-content: center")
+        .style(.display, "flex")
+        .style(.flexGrow, "1")
+        .style(.flexShrink, "0")
+        .style(.flexDirection, "column")
+        .style(.justifyContent, "center")
         .class("work-tool-item")
         
     }
