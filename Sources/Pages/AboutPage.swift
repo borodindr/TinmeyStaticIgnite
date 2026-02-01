@@ -37,7 +37,7 @@ struct AboutPage: StaticPage {
             }
             .class("container")
             .class("main-text")
-            .frame(maxWidth: 800)
+            .frame(maxWidth: 700)
             .padding(.horizontal, 20)
             
             FillContainer {
@@ -76,7 +76,7 @@ struct AboutPage: StaticPage {
     
     var subtitle: some HTML {
         Text("Hey, I’m Katya Tinmey.")
-            .font(.bodyExtraLarge)
+            .font(.bodyLarge)
     }
 
     var aboutImage: some InlineElement {

@@ -17,21 +17,21 @@ struct NavBar: HTML {
                 Span("KATYA TINMEY")
                     .fontWeight(.black)
                     .font(.title4)
-                    .margin(.vertical, 15)
             }
+            .width(.viewport)
             .navigationItemAlignment(.trailing)
             .position(.fixedTop)
             .background(.peach)
-            .frame(minHeight: 80)
+            .frame(minHeight: 73)
         }
-        .frame(height: 80)
+        .frame(height: 73)
         .background(.peach)
         .markup()
     }
 }
 
 struct NavLink: HTML, NavigationItem {
-    var navigationBarVisibility: Ignite.NavigationBarVisibility = .always
+    var navigationBarVisibility: NavigationBarVisibility = .automatic
     
     @Environment(\.page) var page
     var text: String
@@ -54,7 +54,7 @@ struct NavLink: HTML, NavigationItem {
     }
     
     var body: some HTML {
-         Link(isSelected ? selectedTextElement : textElement, target: target)
+        Link(selectedTextElement, target: target)
     }
     
     var textElement: some InlineElement {
@@ -74,8 +74,10 @@ struct NavLink: HTML, NavigationItem {
     var selectedTextElement: some InlineElement {
         Span {
             textElement
-            Span()
-                .class("nav-button-dot")
+            if isSelected {
+                Span()
+                    .class("nav-button-dot")
+            }
         }
         .style(.display, "inline-flex")
         .style(.flexDirection, "column")
@@ -83,5 +85,6 @@ struct NavLink: HTML, NavigationItem {
         .style(.alignItems, "center")
         .style(.gap, "2px")
         .style(.position, "relative")
+        .margin(.vertical, 12)
     }
 }

@@ -18,29 +18,40 @@ struct ProjectsList: HTML {
     var body: some HTML {
         Section {
             Section {
-                subtitleText
-                expertiseList
-                titleText
-                ctaHeader
-                if limit != nil {
-                    ctaButton
+                VStack(spacing: 80) {
+                    VStack(spacing: 40) {
+                        VStack(spacing: 24) {
+                            VStack(spacing: 24) {
+                                titleText
+                                subtitleText
+                                expertiseList
+                            }
+                            .margin(.vertical, 24)
+                            
+                            ctaHeader
+                        }
+                        if limit != nil {
+                            ctaButton
+                        }
+                        projectsList
+//                        if limit != nil {
+//                            seeMoreButton
+//                        }
+                    }
+                    
+                    VStack(spacing: 40) {
+                        Text("Book Cover Design")
+                            .font(.title1)
+                        Text("In my past life as a book designer at Eksmo Publishing House, I brought stories to life through design and illustration, crafting covers and layouts for genres like non-fiction, sci-fi, young adult and etc. Hope you enjoy scrolling it!")
+                            .style(.marginLeft, "auto")
+                            .style(.marginRight, "auto")
+                            .frame(maxWidth: 900)
+                            .font(.bodySmall)
+                    }
                 }
-                projectsList
-                if limit != nil {
-                    seeMoreButton
-                }
-                
-                Text("Book Cover Design")
-                    .font(.title2)
-                    .margin(.top, 120)
-                Text("In my past life as a book designer at Eksmo Publishing House, I brought stories to life through design and illustration, crafting covers and layouts for genres like non-fiction, sci-fi, young adult and etc. Hope you enjoy scrolling it!")
-                    .margin(.top, 24)
-                    .style(.marginLeft, "auto")
-                    .style(.marginRight, "auto")
-                    .frame(maxWidth: 900)
             }
             .horizontalAlignment(.center)
-            .margin(.top, 64)
+            .margin(.top, 80)
             .class("container")
             
             CoversCarousel()
@@ -49,8 +60,7 @@ struct ProjectsList: HTML {
 
     var titleText: some HTML {
         Text("Projects")
-            .font(.title2)
-            .margin(.top, 80)
+            .font(.title1)
     }
 
     var subtitleText: some HTML {
@@ -70,11 +80,10 @@ struct ProjectsList: HTML {
         .style(.alignContent, "center")
         .style(.gap, "10px")
         .style(.flexWrap, "wrap")
-        .margin(.top, 30)
     }
 
-    func expertiseText(_ text: String) -> some HTML {
-        Text(text)
+    func expertiseText(_ text: String) -> some InlineElement {
+        Span(text)
             .font(.title5)
             .cornerRadius(15)
             .border(.black, width: 1)
@@ -86,7 +95,7 @@ struct ProjectsList: HTML {
 
     var ctaHeader: some HTML {
         Text("Get an inside look into my creative process and see what's come along.")
-            .margin(.top, 24)
+            .font(.bodySmall)
             .style(.marginLeft, "auto")
             .style(.marginRight, "auto")
             .frame(maxWidth: 900)
@@ -97,7 +106,6 @@ struct ProjectsList: HTML {
             .style(.display, "flex")
             .style(.flexDirection, "column")
             .style(.alignItems, "center")
-            .margin(.top, 48)
     }
     
     var projectsList: some HTML {
@@ -110,13 +118,12 @@ struct ProjectsList: HTML {
         .style(.flexWrap, "wrap")
         .style(.flexDirection, "row")
         .style(.gap, "80px 100px")
-        .margin(.top, 100)
+        .padding(.vertical, 40)
     }
 
     var seeMoreButton: some HTML {
         CTAButton("See more", target: ProjectsListPage().path, style: .secondary)
             .frame(maxWidth: 250)
-            .margin(.top, 64)
             .style(.marginLeft, "auto")
             .style(.marginRight, "auto")
     }

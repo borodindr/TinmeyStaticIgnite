@@ -7,6 +7,11 @@
     }
 }
 
+* {
+    margin: 0;
+    padding: 0;
+}
+
 h1 {
     font-size: 48px;
     font-weight: 900;
@@ -68,21 +73,21 @@ h5 {
 }
 
 p {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 400;
-    line-height: 26px;
+    line-height: 30px;
 }
 
 span {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 400;
-    line-height: 26px;
+    line-height: 30px;
 }
 
 li {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 400;
-    line-height: 26px;
+    line-height: 30px;
 }
 
 a {
@@ -96,6 +101,15 @@ a:hover {
 
 .container {
     --bs-gutter-x: 40px;
+    
+    @media (min-width: 768px) {
+        --bs-gutter-x: 80px;
+    }
+}
+
+.navbar .container-fluid {
+  max-width: 1400px; /* pick your width */
+  --bs-gutter-x: 80px;
 }
 
 .nav-link {
@@ -308,24 +322,23 @@ a:hover {
         --f-button-next-pos: calc(2400px / 2 - 44px - (var(--carousel-buttons-spacing) / 2));
         --f-button-prev-pos: calc(2400px / 2 - 44px - 6px);
     }
+    /*
+    .container {
+        @media (min-width: 576px) {
+            max-width: var(--theme-container-sm, 540px);
+        }
+        @media (min-width: 768px) {
+            max-width: var(--theme-container-md, 720px);
+        }
+        @media (min-width: 992px) {
+            max-width: var(--theme-container-lg, 960px);
+        }
+        @media (min-width: 1200px) {
+            max-width: var(--theme-container-xl, 1140px);
+        }
+        @media (min-width: 1400px) {
+            max-width: var(--theme-container-xxl, 1320px);
+        }
+    }
+    */
 }
-
-/*
- .container {
-     @media (min-width: 576px) {
-         max-width: var(--theme-container-sm, 540px);
-     }
-     @media (min-width: 768px) {
-         max-width: var(--theme-container-md, 720px);
-     }
-     @media (min-width: 992px) {
-         max-width: var(--theme-container-lg, 960px);
-     }
-     @media (min-width: 1200px) {
-         max-width: var(--theme-container-xl, 1140px);
-     }
-     @media (min-width: 1400px) {
-         max-width: var(--theme-container-xxl, 1320px);
-     }
- }
- */

@@ -130,8 +130,4 @@ extension FontStyle {
     static var bodyLarge: Self {
         FontStyle(size: 28, height: 40)
     }
-    
-    static var bodyExtraLarge: Self {
-        FontStyle(size: 32, height: 46)
-    }
 }

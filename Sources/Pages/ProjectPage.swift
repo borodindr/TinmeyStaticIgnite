@@ -19,7 +19,7 @@ struct ProjectPage: ArticlePage {
                     .margin(.bottom, 48)
                     .font(.title1)
                 Text(description)
-                    .font(.bodyExtraLarge)
+                    .font(.bodyLarge)
             }
             .horizontalAlignment(.center)
             .padding(.vertical, 120)
@@ -33,7 +33,7 @@ struct ProjectPage: ArticlePage {
         }
         .class("container")
         .class("project-content")
-        .frame(maxWidth: 900)
+        .frame(maxWidth: 700)
         .padding(.horizontal, 20)
         .margin(.bottom, 80)
     }
