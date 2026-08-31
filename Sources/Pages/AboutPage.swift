@@ -21,16 +21,6 @@ struct AboutPage: StaticPage {
 
     var body: some HTML {
         Section {
-            GradientContainer {
-                Section {
-                    header
-                    subtitle
-                }
-                .horizontalAlignment(.center)
-                .padding(.vertical, 120)
-            }
-            .margin(.bottom, 100)
-            
             Section {
                 aboutImage
                 aboutMeText
@@ -40,11 +30,13 @@ struct AboutPage: StaticPage {
                 educationText
                 beyondDesignText
                 languagesText
+                aboutEndImage
             }
             .class("container")
             .class("main-text")
             .frame(maxWidth: 700)
             .padding(.horizontal, 20)
+            .margin(.top, 100)
         }
         .class("about")
     }
@@ -237,91 +229,9 @@ struct AboutPage: StaticPage {
         .margin(.bottom, 32)
     }
     
-    var cardsList: some HTML {
-        Section {
-            ForEach(cards) {
-                cardView($0)
-            }
-        }
-        .style(.display, "flex")
-        .style(.flexWrap, "wrap")
-        .style(.flexDirection, "row")
-        .style(.justifyContent, "center")
-        .style(.alignItems, "flex-start")
-        .style(.gap, "24px")
-        .margin(.top, 80)
-    }
-    
-    func cardView(_ card: Card) -> some HTML {
-        Section {
-            Section {
-                Text(card.number)
-                    .style(.fontSize,"48px")
-                    .style(.lineHeight, "60px")
-                    .fontWeight(.black)
-                    .foregroundStyle(.olive)
-                    .margin(.bottom, 16)
-                    .padding(0)
-                
-                Text(card.title)
-                    .font(.title3)
-                    .margin(.bottom, 4)
-                
-                Text(card.subtitle)
-                    .margin(.bottom, 4)
-            }
-            .horizontalAlignment(.leading)
-            .frame(alignment: .top)
-        }
-        .background(.white)
-        .cornerRadius(10)
-        .padding(16)
-        .frame(height: 300)
-        .class("process-card")
-        .style(.flexGrow, "1")
-        .style(.flexShrink, "0")
-        .style(.flexBasis, "30%")
-        .style(.flexDirection, "column")
-    }
-
-    var cards: [Card] {
-        [
-            Card(
-                number: "01",
-                title: "Problem Analysis",
-                subtitle: "Meet with stakeholders to understand goals, constraints, and project scope."
-            ),
-            Card(
-                number: "02",
-                title: "Research",
-                subtitle: "Research the target audience, their pain points, competitors, and best practices to uncover gaps and opportunities."
-            ),
-            Card(
-                number: "03",
-                title: "Ideation",
-                subtitle: "Brainstorm ideas and exploring multiple approaches, from conventional to out-of-the-box solutions."
-            ),
-            Card(
-                number: "04",
-                title: "Designing Solutions",
-                subtitle: "Create wireframes to define layouts and interactions, then apply visual design principles to produce high-fidelity mockups."
-            ),
-            Card(
-                number: "05",
-                title: "Testing & Iteraction",
-                subtitle: "Collaborate with developers for accurate implementation and test the product post-development to address bugs and design inconsistencies."
-            ),
-            Card(
-                number: "06",
-                title: "Launch & Learn",
-                subtitle: "Monitor user feedback and analytics post-launch to identify areas for improvement and future iterations."
-            ),
-        ]
-    }
-    
-    struct Card {
-        var number: String
-        var title: String
-        var subtitle: String
+    var aboutEndImage: some InlineElement {
+        Image("/images/about/about-end.jpg", description: "Photo of Katya Tinmey")
+            .resizable()
+            .horizontalAlignment(.center)
     }
 }
