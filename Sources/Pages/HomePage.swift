@@ -36,7 +36,9 @@ struct HomePage: StaticPage {
 
     var descriptionText: some HTML {
         VStack(spacing: 0) {
-            Text("I’m interested in why people do what they do — and how that shapes the way we design.")
+            Text("UX Lead · HCLTech × Gap Inc. · Texas, USA")
+                .fontWeight(.bold)
+            Text("I’m interested in why people do what they do and how that shapes the way we design.")
                 .padding(.bottom, 20)
             Text("UX ↔ Visual")
                 .fontWeight(.bold)
@@ -58,8 +60,8 @@ struct HomePage: StaticPage {
 
     var ctaButtons: some HTML {
         Section {
-            CTAButton("View portfolio", target: ProjectsListPage().path, style: .primary)
-            CTAButton("Chat with me", target: mailto, style: .secondary)
+            CTAButton("Works", target: ProjectsListPage().path, style: .primary)
+            CTAButton("About", target: AboutPage().path, style: .secondary)
         }
         .style(.display, "flex")
         .style(.justifyContent, "center")
