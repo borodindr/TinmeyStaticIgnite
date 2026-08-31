@@ -29,30 +29,37 @@ struct HomePage: StaticPage {
     }
 
     var titleText: some HTML {
-        Text("Hi, I am Katya Tinmey")
+        Text("UX Designer")
             .font(.title1)
             .style(.textAlign, "center")
     }
 
     var descriptionText: some HTML {
-        Text("UX/UI designer with 10+ years of experience creating scalable digital products that balance user needs, business goals, and technical constraints across complex B2B and consumer platforms.")
-            .font(.bodyLarge)
-            .style(.marginLeft, "auto")
-            .style(.marginRight, "auto")
-            .frame(maxWidth: 800)
-            .style(.textAlign, "center")
+        VStack(spacing: 0) {
+            Text("I’m interested in why people do what they do — and how that shapes the way we design.")
+                .padding(.bottom, 20)
+            Text("UX ↔ Visual")
+                .fontWeight(.bold)
+            Text("Technology ↔ People")
+                .fontWeight(.bold)
+            Text("Business ↔ Users")
+                .fontWeight(.bold)
+            Text("Design ↔ Human Behavior")
+                .fontWeight(.bold)
+                .padding(.bottom, 30)
+            Text("10+ years in design · USA · Japan · Russia")
+        }
+        .font(.bodyLarge)
+        .style(.marginLeft, "auto")
+        .style(.marginRight, "auto")
+        .frame(maxWidth: 800)
+        .style(.textAlign, "center")
     }
 
     var ctaButtons: some HTML {
         Section {
-            CTAButton("Get in touch", target: mailto, style: .primary)
-            CTAButton("About", target: AboutPage().path, style: .secondary)
-//            CTAButton(
-//                "See resume",
-//                target: "https://drive.google.com/file/d/1tOF5KL3jzmwk_34jPq-zoLlAziTItSA_/view",
-//                style: .secondary,
-//                openInNewTab: true
-//            )
+            CTAButton("View portfolio", target: ProjectsListPage().path, style: .primary)
+            CTAButton("Chat with me", target: mailto, style: .secondary)
         }
         .style(.display, "flex")
         .style(.justifyContent, "center")

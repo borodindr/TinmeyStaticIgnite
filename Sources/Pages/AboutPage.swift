@@ -33,50 +33,35 @@ struct AboutPage: StaticPage {
             
             Section {
                 aboutImage
-                mainText
+                aboutMeText
+                currentlyText
+                selectedExperienceText
+                areasText
+                educationText
+                beyondDesignText
+                languagesText
             }
             .class("container")
             .class("main-text")
             .frame(maxWidth: 700)
             .padding(.horizontal, 20)
-            
-            FillContainer {
-                Section {
-                    WorkTools()
-                }
-                .padding(.top, 100)
-                .padding(.bottom, 24)
-            }
-            
-            FillContainer {
-                Section {
-                    Section {
-                        Text("My Process")
-                            .margin(.bottom, 24)
-                            .font(.title2)
-                        Text("Get an inside look into my creative process and see what's come along.")
-                    }
-                    .horizontalAlignment(.center)
-                    .margin(.bottom, 40)
-                    
-                    cardsList
-                }
-                .class("process")
-                .padding(.top, 100)
-            }
         }
         .class("about")
     }
     
     var header: some HTML {
-        Text("How I got here and what I stand for")
+        Text("About me")
             .margin(.bottom, 48)
             .font(.title1)
     }
     
     var subtitle: some HTML {
-        Text("Hey, I’m Katya Tinmey.")
-            .font(.bodyLarge)
+        VStack {
+            Text("UX Designer · 10+ years in design")
+                .font(.bodyLarge)
+            Text("USA · Japan · Russia")
+                .font(.bodyLarge)
+        }
     }
 
     var aboutImage: some InlineElement {
@@ -88,34 +73,168 @@ struct AboutPage: StaticPage {
     }
     
     @HTMLBuilder
-    var mainText: some HTML {
+    var aboutMeText: some HTML {
         Text(
         """
-        I was born and raised in the snowy mountains of Siberia (Republic of Tuva) and now call the sunny, vibrant city of Austin, Texas, home.
+        ABOUT ME
+        """
+        )
+        .fontWeight(.bold)
+        Text(
+        """
+        I’ve been designing since 2016.
         """
         )
         Text(
         """
-        My curiosity about people and creativity led me to earn a Master’s degree in Communication Design, travel to different parts of the world, and learn how design connects with the human experience. Over the years, I’ve worked as a book cover designer, UX designer, brand designer, and web designer, gaining experience with all kinds of clients, budgets, and goals. 
+        Over the years, I’ve worked across UX, UI, Visual, and Product Design in the US and Russia, with projects ranging from US companies to Japanese corporations. My work has ranged from digital products and e-commerce to global brands and enterprise teams.
         """
         )
         Text(
         """
-        I approach design with a mix of bold ideas, attention to detail, and a playful attitude. My goal is to create work that connects with people, makes them curious, and leaves an impression.
+        Today, I work with Gap Inc. through HCLTech, designing digital experiences across the US Loyalty Program, product testing and experimentation.
         """
         )
         Text(
         """
-        When I’m not designing, I’m probably drinking matcha and drawing in local book store, walking my dogs, or traveling the world—always finding ways to stay creative and active.
+        I’ve always been curious about people – why we make certain choices, how culture shapes behavior, and what happens when different perspectives meet. That curiosity eventually led me to coaching. Over the past year, I’ve studied professional coaching at Erickson Coaching International, focusing on listening, asking better questions, understanding what drives people, and helping people find their own way forward. I’ve completed the program and am continuing my development through mentorship.
+        """
+        )
+        Text(
+        """
+        Design is what I do.
+        """
+        )
+        Text(
+        """
+        People are what I’m curious about.
         """
         )
         .margin(.bottom, 32)
-        
-        Text("Available for freelance.")
-        Text {
-            Link.email
-                .role(.dark)
-        }
+    }
+    
+    @HTMLBuilder
+    var currentlyText: some HTML {
+        Text(
+        """
+        CURRENTLY
+        """
+        )
+        .fontWeight(.bold)
+        Text(
+        """
+        Product Design
+        """
+        )
+        .fontWeight(.bold)
+        Text(
+        """
+        HCLTech × Gap Inc.
+        """
+        )
+        Text(
+        """
+        US Loyalty · Testing & Experimentation · Gap/Banana Republic Japan
+        """
+        )
+        .margin(.bottom, 32)
+    }
+    
+    @HTMLBuilder
+    var selectedExperienceText: some HTML {
+        Text(
+        """
+        SELECTED EXPERIENCE
+        """
+        )
+        .fontWeight(.bold)
+        Text(
+        """
+        HCLTech · Gap Inc. · UPLIFT Desk · Apple
+        """
+        )
+        .fontWeight(.bold)
+        Text(
+        """
+        Toyota · Mitsubishi · Embassy of Japan · Eksmo Publishing
+        """
+        )
+        .margin(.bottom, 32)
+    }
+    
+    @HTMLBuilder
+    var areasText: some HTML {
+        Text(
+        """
+        AREAS I WORK ACROSS
+        """
+        )
+        .fontWeight(.bold)
+        Text(
+        """
+        UX · Product · Visual
+        """
+        )
+        .margin(.bottom, 32)
+    }
+    
+    @HTMLBuilder
+    var educationText: some HTML {
+        Text(
+        """
+        EDUCATION
+        """
+        )
+        .fontWeight(.bold)
+        Text(
+        """
+        Master’s in Communication Design · 2016–2018
+        """
+        )
+        .margin(.bottom, 32)
+    }
+    
+    @HTMLBuilder
+    var beyondDesignText: some HTML {
+        Text(
+        """
+        BEYOND DESIGN
+        """
+        )
+        .fontWeight(.bold)
+        Text(
+        """
+        Human Behavior · Coaching
+        """
+        )
+        Text(
+        """
+        Erickson Coaching International (2025-2026)
+        """
+        )
+        .margin(.bottom, 32)
+    }
+    
+    @HTMLBuilder
+    var languagesText: some HTML {
+        Text(
+        """
+        LANGUAGES
+        """
+        )
+        .fontWeight(.bold)
+        Text(
+        """
+        English · Русский · 日本語 (basic) · Tuvan (understanding)
+        """
+        )
+        .margin(.bottom, 32)
+        Text(
+        """
+        Originally from Siberia, I’m Tuvan by heritage.
+        """
+        )
+        .margin(.bottom, 32)
     }
     
     var cardsList: some HTML {

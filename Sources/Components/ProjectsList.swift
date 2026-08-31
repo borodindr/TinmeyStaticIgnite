@@ -20,23 +20,16 @@ struct ProjectsList: HTML {
             Section {
                 VStack(spacing: 80) {
                     VStack(spacing: 40) {
-                        VStack(spacing: 24) {
-                            VStack(spacing: 24) {
-                                titleText
-                                subtitleText
-                                expertiseList
-                            }
-                            .margin(.vertical, 24)
+                        VStack(spacing: 20) {
+                            titleText
+                                .margin(.vertical, 24)
                             
-                            ctaHeader
+                            subtitleText
                         }
                         if limit != nil {
                             ctaButton
                         }
                         projectsList
-//                        if limit != nil {
-//                            seeMoreButton
-//                        }
                     }
                     
                     VStack(spacing: 40) {
@@ -59,50 +52,20 @@ struct ProjectsList: HTML {
     }
 
     var titleText: some HTML {
-        Text("Projects")
+        Text("Work")
             .font(.title1)
     }
 
     var subtitleText: some HTML {
-        Text("Areas of expertise")
-            .font(.title2)
-    }
-
-    var expertiseList: some HTML {
-        Section {
-            ForEach(expertise) { text in
-                expertiseText(text)
-            }
-        }
-        .style(.display, "flex")
-        .style(.justifyContent, "center")
-        .style(.alignItems, "center")
-        .style(.alignContent, "center")
-        .style(.gap, "10px")
-        .style(.flexWrap, "wrap")
-    }
-
-    func expertiseText(_ text: String) -> some InlineElement {
-        Span(text)
-            .font(.title5)
-            .cornerRadius(15)
-            .border(.black, width: 1)
-            .padding(16)
-            .style(.display, "flex")
-            .style(.justifyContent, "center")
-            .style(.alignItems, "center")
-    }
-
-    var ctaHeader: some HTML {
-        Text("Get an inside look into my creative process and see what's come along.")
-            .font(.bodySmall)
+        Text("Selected work across UX, Product, and Visual Design.")
+            .font(.bodyMedium)
             .style(.marginLeft, "auto")
             .style(.marginRight, "auto")
             .frame(maxWidth: 900)
     }
 
     var ctaButton: some HTML {
-        CTAButton("Show me all projects", target: ProjectsListPage().path)
+        CTAButton("See all", target: ProjectsListPage().path)
             .style(.display, "flex")
             .style(.flexDirection, "column")
             .style(.alignItems, "center")
@@ -139,22 +102,5 @@ struct ProjectsList: HTML {
         } else {
             projectsContents
         }
-    }
-
-    var expertise: [String] {
-        [
-            "UX research",
-            "UI design",
-            "product design",
-            "web design",
-            "mobile app design",
-            "wireframing",
-            "prototyping",
-            "interaction design (IxD)",
-            "information architecture (ia)",
-            "accessibility (a11y)",
-            "iconography",
-            "typography"
-        ]
     }
 }
