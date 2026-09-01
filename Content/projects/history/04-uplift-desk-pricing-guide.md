@@ -4,13 +4,13 @@ description: Simplifying Pricing: A UX Approach to the Wall Spaces Pricing Guide
 subtitle: Simplifying Pricing: A UX Approach to the Wall Spaces Pricing Guide
 year: 2025
 tags: UI/UX
-image: /images/projects/uplift-desk-pricing-guide/ud-pricing-guide-cover.jpg
+image: /images/projects/history/uplift-desk-pricing-guide/ud-pricing-guide-cover.jpg
 path: /projects/uplift-desk-pricing-guide
 index: 3
 ---
 # UPLIFT Desk. Simplifying Pricing: A UX Approach to the Wall Spaces Pricing Guide
 
-![UPLIFT Desk CTA Buttons Redesign Hero](/images/projects/uplift-desk-pricing-guide/ud-pricing-guide-hero.jpg)
+![UPLIFT Desk CTA Buttons Redesign Hero](/images/projects/history/uplift-desk-pricing-guide/ud-pricing-guide-hero.jpg)
 
 ## About the Project
 
@@ -38,7 +38,7 @@ For the whole work process scroll file below.
     - Option 1: A single-page list consolidating all products for quick and easy comparison.
     - Option 2: A categorized layout that grouped products into sections with an individualized pricing approach.
 
-![Wall spaces two options](/images/projects/uplift-desk-pricing-guide/wall-spaces-two-options.jpg)
+![Wall spaces two options](/images/projects/history/uplift-desk-pricing-guide/wall-spaces-two-options.jpg)
 
 ### Content Strategy
 
@@ -50,14 +50,14 @@ Icons & Descriptions: I designed set of clean, minimalistic icons paired with c
 
 Modular Text Components: I implemented structured text components to ensure consistency and make it easier to update the document’s visual style efficiently, without requiring manual adjustments to each element.
 
-![Wall spaces icons](/images/projects/uplift-desk-pricing-guide/wall-spaces-icons.png)
+![Wall spaces icons](/images/projects/history/uplift-desk-pricing-guide/wall-spaces-icons.png)
 
-![Wall spaces text components](/images/projects/uplift-desk-pricing-guide/wall-spaces-text-components.jpg)
+![Wall spaces text components](/images/projects/history/uplift-desk-pricing-guide/wall-spaces-text-components.jpg)
 
-![Wall spaces modular components](/images/projects/uplift-desk-pricing-guide/wall-spaces-modular-components.jpg)
+![Wall spaces modular components](/images/projects/history/uplift-desk-pricing-guide/wall-spaces-modular-components.jpg)
 
 #### Outcome & Impact
 
 The new approach to the pricing guide, refined through multiple iterations, transformed a once complex process into a clear, intuitive, and user-friendly document. Customers can now quickly access the information they need, easily compare options, and make confident purchasing decisions with minimal effort.
 
-![Uplift desk pricing guide](/images/projects/uplift-desk-pricing-guide/ud-pricing-guide.jpg)
+![Uplift desk pricing guide](/images/projects/history/uplift-desk-pricing-guide/ud-pricing-guide.jpg)

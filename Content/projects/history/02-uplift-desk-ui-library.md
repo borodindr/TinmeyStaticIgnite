@@ -4,7 +4,7 @@ description: UI Library
 subtitle: UI Library for UPLIFT Desk
 year: 2024
 tags: UI/UX
-image: /images/projects/uplift-desk-ui-library/ud-library-cover.jpg
+image: /images/projects/history/uplift-desk-ui-library/ud-library-cover.jpg
 path: /projects/uplift-desk-ui-library
 index: 1
 ---
@@ -34,24 +34,24 @@ Expanded Color Palette – The initial eight-color scheme was transformed int
 - Status colors for UI states and messaging.
 - Gradients and an evolving palette to support future design needs.
 
-![UI library colors](/images/projects/uplift-desk-ui-library/ui-library-colors.png)
+![UI library colors](/images/projects/history/uplift-desk-ui-library/ui-library-colors.png)
 
 ### Typography Enhancement
 
 Consolidated the font system, standardizing it to Montserrat instead of using two similar fonts. The original five text styles were expanded into a full typographic system, covering everything from large titles to mobile-friendly descriptions.
 
-![UI library typography](/images/projects/uplift-desk-ui-library/ui-library-typography.png)
+![UI library typography](/images/projects/history/uplift-desk-ui-library/ui-library-typography.png)
 
 ### Grid System for Responsive Website
 
 Developed a unified grid system for different screen sizes, with standardized paddings and margins to improve the design-to-development workflow. This ensured a consistent layout structure and simplified the implementation process for developers.
 
-![UI library grid](/images/projects/uplift-desk-ui-library/ui-library-grid.png)
+![UI library grid](/images/projects/history/uplift-desk-ui-library/ui-library-grid.png)
 
 ### CTA Buttons
 
 Button System Overhaul – Introduced a new button system with multiple states, ensuring better usability and interaction feedback.
 
-![UI library buttons light](/images/projects/uplift-desk-ui-library/buttons-light-background.png)
+![UI library buttons light](/images/projects/history/uplift-desk-ui-library/buttons-light-background.png)
 
-![UI library buttons dark](/images/projects/uplift-desk-ui-library/buttons-dark-background.png)
+![UI library buttons dark](/images/projects/history/uplift-desk-ui-library/buttons-dark-background.png)

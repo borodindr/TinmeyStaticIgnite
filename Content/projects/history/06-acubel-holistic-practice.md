@@ -4,13 +4,13 @@ description: Responsive website design
 subtitle: Private Medical Practice Website
 year: 2024
 tags: web design
-image: /images/projects/acubel-holistic-practice/acubel-holistic-practice-project-cover.jpg
+image: /images/projects/history/acubel-holistic-practice/acubel-holistic-practice-project-cover.jpg
 path: /projects/acubel-holistic-practice
 index: 5
 ---
 # Acubel Holistic Practice. Website Design
 
-![Acubel work page](/images/projects/acubel-holistic-practice/acubel-work-page.jpg)
+![Acubel work page](/images/projects/history/acubel-holistic-practice/acubel-work-page.jpg)
 
 ## About the Project
 

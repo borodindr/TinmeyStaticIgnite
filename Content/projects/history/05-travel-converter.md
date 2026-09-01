@@ -4,13 +4,13 @@ description: Mobile (iOS) app design
 subtitle: Mobile (iOS) app design
 year: 2023
 tags: mobile design
-image: /images/projects/travel-converter/travel-converter-project-cover.jpg
+image: /images/projects/history/travel-converter/travel-converter-project-cover.jpg
 path: /projects/travel-converter
 index: 4
 ---
 # US Travel Unit Converter. iOS App Design
 
-![Travel Converter Hero](/images/projects/travel-converter/travel-converter-hero.jpg)
+![Travel Converter Hero](/images/projects/history/travel-converter/travel-converter-hero.jpg)
 
 ## About the Project
 
@@ -39,24 +39,24 @@ My goal was to put the following on one main screen: 
 4. Digit input.
 5. Space for advertising.
 
-![Main Screen Functionality](/images/projects/travel-converter/travel-converter-functionality.jpg)
+![Main Screen Functionality](/images/projects/history/travel-converter/travel-converter-functionality.jpg)
 
 ### Dark and Light Modes
 
 For this app, I chose colors that are associated with travel, namely blue and purple. I also checked that the combination of background and accent colors was in accordance with the color contrast checker.
 
-![Dark and Light Modes](/images/projects/travel-converter/travel-converter-dark-and-light-modes.jpg)
+![Dark and Light Modes](/images/projects/history/travel-converter/travel-converter-dark-and-light-modes.jpg)
 
 ### Branding and UI System
 
 In the logo, my aim was to convey two concepts seamlessly: the conversion of fundamental empirical/metric values and the essence of travel.
 
-![Branding and UI System](/images/projects/travel-converter/travel-converter-branding-and-ui-system.jpg)
+![Branding and UI System](/images/projects/history/travel-converter/travel-converter-branding-and-ui-system.jpg)
 
 ### High-fidelity designs
 
-![High-fidelity designs](/images/projects/travel-converter/travel-converter-high-fidelity-1.jpg)
+![High-fidelity designs](/images/projects/history/travel-converter/travel-converter-high-fidelity-1.jpg)
 
-![High-fidelity designs](/images/projects/travel-converter/travel-converter-high-fidelity-2.jpg)
+![High-fidelity designs](/images/projects/history/travel-converter/travel-converter-high-fidelity-2.jpg)
 
-![High-fidelity designs](/images/projects/travel-converter/travel-converter-high-fidelity-3.jpg)
+![High-fidelity designs](/images/projects/history/travel-converter/travel-converter-high-fidelity-3.jpg)

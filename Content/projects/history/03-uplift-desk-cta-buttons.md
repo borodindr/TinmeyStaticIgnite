@@ -4,13 +4,13 @@ description: CTA buttons redesign
 subtitle: CTA buttons redesign
 year: 2025
 tags: UI/UX
-image: /images/projects/uplift-desk-cta-buttons/ud-cta-buttons-project-cover.jpg
+image: /images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-project-cover.jpg
 path: /projects/uplift-desk-cta-buttons
 index: 2
 ---
 # UPLIFT Desk. CTA Buttons Redesign
 
-![UPLIFT Desk CTA Buttons Redesign Hero](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-hero.jpg)
+![UPLIFT Desk CTA Buttons Redesign Hero](/images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-hero.jpg)
 
 ## About the Project
 
@@ -27,7 +27,7 @@ Buttons are interactive elements that, when clicked, trigger a desired action. T
 
 In digital marketing, buttons are often used as CTAs (Calls to Action) to encourage specific behaviors, such as signing up for a newsletter, downloading a resource, or making a purchase.
 
-![What are CTA buttons](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-what-are-ctas.jpg)
+![What are CTA buttons](/images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-what-are-ctas.jpg)
 
 ### Why Accessibility + Design Matter
 
@@ -55,7 +55,7 @@ Every extra click, confusing element, or inaccessible design? It’s sand in the
 4. **Mixed Button Styles:** CTAs feature inconsistent shapes, with some buttons having sharp corners and others soft edges, leading to a disjointed look.
 5. **Inconsistent Button States:** Button states lack uniform styling, which can confuse users instead of guiding them through actions.
 
-![Current CTAs + Competitor Research](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-current-ctas-competitor-research.jpg)
+![Current CTAs + Competitor Research](/images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-current-ctas-competitor-research.jpg)
 
 ### 1. Primary Button Design
 
@@ -73,7 +73,7 @@ For User Experience: Users may overlook the primary action, causing confusion an
 
 The new design makes the primary button stand out with a bolder appearance and distinct, consistent states to emphasize its importance. Enhancing the primary CTA’s design with a bold, solid fill and a standout hover state will improve visibility and usability, driving better results.
 
-![Primary Button Design](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-primary-button-design.jpg)
+![Primary Button Design](/images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-primary-button-design.jpg)
 
 ### 2. Text Style Inconsistency
 
@@ -100,7 +100,7 @@ Font Weight and Size: Consistent font weight - Bold and size (e.g., 15px) for al
 
 This consistency will enhance readability, create a unified brand identity, and provide a seamless user experience.
 
-![Text Style Consistency](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-text-style-consistency.jpg)
+![Text Style Consistency](/images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-text-style-consistency.jpg)
 
 ### 3. Color Issue
 
@@ -128,7 +128,7 @@ Font Weight and Size: Consistent font weight - Bold and size (e.g., 15px) for al
 
 This consistency will enhance readability, create a unified brand identity, and provide a seamless user experience.
 
-![Color Issues](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-color-issues.jpg)
+![Color Issues](/images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-color-issues.jpg)
 
 ### 4. Inconsistent Button Design
 
@@ -148,7 +148,7 @@ The new design have standardized sizes and padding.
 
 New style adopts a single corner style—either sharp or rounded—for all buttons to create visual consistency and alignment with the brand's design language.
 
-![Size Consistency](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-size-consistency.jpg)
+![Size Consistency](/images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-size-consistency.jpg)
 
 ### 5. Button States
 
@@ -166,9 +166,9 @@ For User Experience: Inconsistent states disrupt the flow, making it harder for 
 
 Implement a consistent design for all button states (default, hover, disabled, focus, etc.) with clear animations to enhance interactivity and guide user actions effectively.
 
-![Button States (Light Mode)](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-button-states-light.jpg)
+![Button States (Light Mode)](/images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-button-states-light.jpg)
 
-![Button States (Dark Mode)](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-button-states-dark.jpg)
+![Button States (Dark Mode)](/images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-button-states-dark.jpg)
 
 ### Animation Storyboard
 
@@ -185,4 +185,4 @@ Animation in CTAs (Call-to-Action buttons) serves multiple purposes, enhancing b
 - Reinforcing Brand Identity: Unique animations can align with a brand’s personality and values, making CTAs more recognizable.
 - Guiding the User Journey: Animations can emphasize the next step in the process.ons effectively.
 
-![Animation Storyboard](/images/projects/uplift-desk-cta-buttons/ud-cta-buttons-button-animation-storyboard.jpg)
+![Animation Storyboard](/images/projects/history/uplift-desk-cta-buttons/ud-cta-buttons-button-animation-storyboard.jpg)

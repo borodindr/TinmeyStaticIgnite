@@ -17,8 +17,56 @@ extension Article {
         metadata["displayTitle"] as? String ?? title
     }
 
+    var previewTitle: String {
+        if metadata["previewTitle"] != nil {
+            return metadata["previewTitle"] as? String ?? ""
+        }
+
+        return displayTitle
+    }
+
     var year: String {
         metadata["year"] as! String
+    }
+
+    var projectDescription: String {
+        metadata["description"] as? String ?? ""
+    }
+
+    var previewDescription: String {
+        if metadata["previewDescription"] != nil {
+            return metadata["previewDescription"] as? String ?? ""
+        }
+
+        return projectDescription
+    }
+
+    var projectSubtitle: String {
+        metadata["subtitle"] as? String ?? ""
+    }
+
+    var previewSubtitle: String {
+        if metadata["previewSubtitle"] != nil {
+            return metadata["previewSubtitle"] as? String ?? ""
+        }
+
+        return projectSubtitle
+    }
+
+    var isFeatured: Bool {
+        metadata["featured"] as? String == "true"
+    }
+
+    var impactTitle: String {
+        metadata["impactTitle"] as? String ?? ""
+    }
+
+    var impactValue: String {
+        metadata["impactValue"] as? String ?? ""
+    }
+
+    var headerImagePath: String? {
+        metadata["headerImage"] as? String
     }
 
     var genre: String {

@@ -4,13 +4,13 @@ description: Cart Page Redesign
 subtitle: Cart Page Redesign 2024
 year: 2025
 tags: UI/UX
-image: /images/projects/uplift-desk-cart-page-redesign/ud-cart-redesign-cover.jpg
+image: /images/projects/history/uplift-desk-cart-page-redesign/ud-cart-redesign-cover.jpg
 path: /projects/uplift-desk-cart-page-redesign
 index: 0
 ---
 # UPLIFT Desk. Cart Page Redesign
 
-![UPLIFT Desk cart page redesign Hero](/images/projects/uplift-desk-cart-page-redesign/ud-cart-redesign-hero.jpg)
+![UPLIFT Desk cart page redesign Hero](/images/projects/history/uplift-desk-cart-page-redesign/ud-cart-redesign-hero.jpg)
 
 ## About the Project
 
@@ -30,7 +30,7 @@ A cart page redesign focuses on improving the user experience (UX), usability
 
 ### “Before” Cart Page
 
-![Cart page before](/images/projects/uplift-desk-cart-page-redesign/cart-before.png)
+![Cart page before](/images/projects/history/uplift-desk-cart-page-redesign/cart-before.png)
 
 ### “After” Cart Page
 
@@ -50,24 +50,24 @@ By addressing the challenges of presenting complex product information, the rede
 
 ### Desktop
 
-![Cart page desktop](/images/projects/uplift-desk-cart-page-redesign/cart-after.jpg)
+![Cart page desktop](/images/projects/history/uplift-desk-cart-page-redesign/cart-after.jpg)
 
 ### Mobile
 
-![Cart page mobile](/images/projects/uplift-desk-cart-page-redesign/cart-after-mobile.jpg)
+![Cart page mobile](/images/projects/history/uplift-desk-cart-page-redesign/cart-after-mobile.jpg)
 
 ### Shipping Address Drop Down Menu
 
-![Cart page Shipping Address Drop Down Menu](/images/projects/uplift-desk-cart-page-redesign/cart-after-estimate-shipping.jpg)
+![Cart page Shipping Address Drop Down Menu](/images/projects/history/uplift-desk-cart-page-redesign/cart-after-estimate-shipping.jpg)
 
 ### Coupon Code Drop Down Menu 
 
-![Cart page Coupon Code Drop Down Menu](/images/projects/uplift-desk-cart-page-redesign/cart-after-coupon-code.jpg)
+![Cart page Coupon Code Drop Down Menu](/images/projects/history/uplift-desk-cart-page-redesign/cart-after-coupon-code.jpg)
 
 ### Status Indicators
 
-![Cart page Status Indicators](/images/projects/uplift-desk-cart-page-redesign/cart-statuses-mobile.jpg)
+![Cart page Status Indicators](/images/projects/history/uplift-desk-cart-page-redesign/cart-statuses-mobile.jpg)
 
 ### Components Library
 
-![Cart page components](/images/projects/uplift-desk-cart-page-redesign/cart-components.jpg)
+![Cart page components](/images/projects/history/uplift-desk-cart-page-redesign/cart-components.jpg)

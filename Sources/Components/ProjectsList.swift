@@ -9,12 +9,12 @@ import Ignite
 
 struct ProjectsList: HTML {
     @Environment(\.articles) var articles
-    var limit: Int?
-    
-    init(limit: Int? = nil) {
-        self.limit = limit
+    var style: Style
+
+    init(style: Style = .worksPage) {
+        self.style = style
     }
-    
+
     var body: some HTML {
         Section {
             Section {
@@ -23,30 +23,42 @@ struct ProjectsList: HTML {
                         VStack(spacing: 20) {
                             titleText
                                 .margin(.vertical, 24)
-                            
+
                             subtitleText
                         }
-                        if limit != nil {
+
+                        if style == .home {
                             ctaButton
                         }
-                        projectsList
+
+                        recentSection
+
+                        if style == .worksPage {
+                            historySection
+                        }
                     }
-                    
+                    .style(.width, "100%")
+
                     VStack(spacing: 40) {
-                        Text("Book Cover Design")
+                        Text("WHERE IT STARTED")
                             .font(.title1)
-                        Text("In my past life as a book designer at Eksmo Publishing House, I brought stories to life through design and illustration, crafting covers and layouts for genres like non-fiction, sci-fi, young adult and etc. Hope you enjoy scrolling it!")
-                            .style(.marginLeft, "auto")
-                            .style(.marginRight, "auto")
-                            .frame(maxWidth: 900)
-                            .font(.bodySmall)
+                        VStack {
+                            Text("Before UX, there was visual design.")
+                            Text("My background in communication and visual design still shapes how I approach digital products today.")
+                        }
+                        .style(.marginLeft, "auto")
+                        .style(.marginRight, "auto")
+                        .frame(maxWidth: 900)
+                        .font(.bodySmall)
                     }
+                    .style(.width, "100%")
                 }
+                .style(.width, "100%")
             }
             .horizontalAlignment(.center)
             .margin(.top, 80)
             .class("container")
-            
+
             CoversCarousel()
         }
     }
@@ -70,10 +82,81 @@ struct ProjectsList: HTML {
             .style(.flexDirection, "column")
             .style(.alignItems, "center")
     }
-    
-    var projectsList: some HTML {
+
+    var recentSection: some HTML {
+        featuredProjectPreview
+            .class("works-subsection")
+            .class("recent-subsection")
+            .horizontalAlignment(.leading)
+    }
+
+    var historySection: some HTML {
+        legacyProjectsList
+            .class("works-subsection")
+    }
+
+    func subsectionTitle(_ title: String) -> some HTML {
+        Text(title)
+            .font(.title3)
+            .class("works-subsection-title")
+    }
+
+    var featuredProjectPreview: some HTML {
         Section {
-            ForEach(projects) {
+            if let article = featuredProject, let image = article.image {
+                Section {
+                    VStack(alignment: .leading, spacing: 16) {
+                        featuredProjectTags(article: article)
+
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(article.year)
+                                .font(.title5)
+                                .foregroundStyle(.olive)
+                                .class("featured-project-year")
+
+                            Text(article.previewTitle)
+                                .font(.title3)
+                                .class("featured-project-title")
+
+                            Text(article.previewDescription)
+                                .font(.bodySmall)
+                                .class("featured-project-description")
+                        }
+                        .class("featured-project-copy")
+
+                        Link(target: article.path) {
+                            Span("SEE PROJECT")
+                                .font(.callToActionButton)
+                                .style(.borderBottom, "2px solid \(Color.olive.description)")
+                                .class("featured-project-cta")
+                        }
+                    }
+                    .class("featured-project-content")
+
+                    Link(target: article.path) {
+                        Image(image, description: "\(article.displayTitle) project image")
+                            .resizable()
+                            .class("featured-project-visual")
+                    }
+                }
+                .class("featured-project-card")
+            }
+        }
+    }
+
+    func featuredProjectTags(article: Article) -> some HTML {
+        Section {
+            ForEach(article.tags ?? []) {
+                Span($0)
+                    .class("featured-project-tag")
+            }
+        }
+        .class("featured-project-tags")
+    }
+
+    var legacyProjectsList: some HTML {
+        Section {
+            ForEach(historyProjects) {
                 ProjectPreview(article: $0)
             }
         }
@@ -84,23 +167,26 @@ struct ProjectsList: HTML {
         .padding(.vertical, 40)
     }
 
-    var seeMoreButton: some HTML {
-        CTAButton("See more", target: ProjectsListPage().path, style: .secondary)
-            .frame(maxWidth: 250)
-            .style(.marginLeft, "auto")
-            .style(.marginRight, "auto")
+    var featuredProject: Article? {
+        projects.first(where: \.isFeatured)
     }
-    
+
     var projects: [Article] {
-        let projectsContents = articles
+        articles
             .typed("projects")
             .sorted {
                 $0.index < $1.index
             }
-        return if let limit, projectsContents.count > limit {
-            .init(projectsContents[0..<limit])
-        } else {
-            projectsContents
-        }
+    }
+
+    var historyProjects: [Article] {
+        projects.filter { !$0.isFeatured }
+    }
+}
+
+extension ProjectsList {
+    enum Style {
+        case home
+        case worksPage
     }
 }

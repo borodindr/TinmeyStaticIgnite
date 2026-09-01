@@ -25,7 +25,7 @@ struct HomePage: StaticPage {
             .padding(.vertical, 100)
         }
         
-        ProjectsList(limit: 4)
+        ProjectsList(style: .home)
     }
 
     var titleText: some HTML {

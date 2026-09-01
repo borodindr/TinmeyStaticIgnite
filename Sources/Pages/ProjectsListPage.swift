@@ -20,6 +20,6 @@ struct ProjectsListPage: StaticPage, HTML {
     }
     
     var body: some HTML {
-        ProjectsList()
+        ProjectsList(style: .worksPage)
     }
 }
