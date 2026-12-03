@@ -76,4 +76,8 @@ extension Article {
     var author: String {
         metadata["author"] as! String
     }
+    
+    var isPreviewOnly: Bool {
+        metadata["isPreviewOnly"] as? String == "true"
+    }
 }

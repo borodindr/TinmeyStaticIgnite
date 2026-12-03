@@ -33,9 +33,7 @@ struct ProjectsList: HTML {
 
                         recentSection
 
-                        if style == .worksPage {
-                            historySection
-                        }
+                        historySection
                     }
                     .style(.width, "100%")
 
@@ -64,7 +62,7 @@ struct ProjectsList: HTML {
     }
 
     var titleText: some HTML {
-        Text("Work")
+        Text("WORK")
             .font(.title1)
     }
 
@@ -124,19 +122,27 @@ struct ProjectsList: HTML {
                         }
                         .class("featured-project-copy")
 
-                        Link(target: article.path) {
-                            Span("SEE PROJECT")
-                                .font(.callToActionButton)
-                                .style(.borderBottom, "2px solid \(Color.olive.description)")
-                                .class("featured-project-cta")
+                        if !article.isPreviewOnly {
+                            Link(target: article.path) {
+                                Span("SEE PROJECT")
+                                    .font(.callToActionButton)
+                                    .style(.borderBottom, "2px solid \(Color.olive.description)")
+                                    .class("featured-project-cta")
+                            }
                         }
                     }
                     .class("featured-project-content")
 
-                    Link(target: article.path) {
+                    if article.isPreviewOnly {
                         Image(image, description: "\(article.displayTitle) project image")
                             .resizable()
                             .class("featured-project-visual")
+                    } else {
+                        Link(target: article.path) {
+                            Image(image, description: "\(article.displayTitle) project image")
+                                .resizable()
+                                .class("featured-project-visual")
+                        }
                     }
                 }
                 .class("featured-project-card")
@@ -180,7 +186,11 @@ struct ProjectsList: HTML {
     }
 
     var historyProjects: [Article] {
-        projects.filter { !$0.isFeatured }
+        if style == .home {
+            Array(projects.filter { !$0.isFeatured }.prefix(2))
+        } else {
+            projects.filter { !$0.isFeatured }
+        }
     }
 }
 

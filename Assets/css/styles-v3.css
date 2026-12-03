@@ -175,10 +175,10 @@ a:hover {
 .featured-project-card {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 40px;
+    gap: 100px;
     align-items: center;
     width: 100%;
-    padding: 24px;
+/*    padding: 24px;*/
     
     @media (max-width: 991px) {
         grid-template-columns: 1fr;
@@ -248,11 +248,11 @@ a:hover {
 .featured-project-visual {
     display: block;
     width: 100%;
-    max-width: 450px;
+/*    max-width: 570px;*/
     justify-self: end;
     object-fit: cover;
     min-height: 420px;
-    border-radius: 24px;
+    border-radius: 12px;
     
     @media (max-width: 991px) {
         justify-self: stretch;

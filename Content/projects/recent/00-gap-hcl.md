@@ -1,20 +1,21 @@
 ---
 title: Gap Inc. Loyalty
 displayTitle: Gap Inc. / HCLTech
-previewTitle: Gap Inc. / HCLTech
+previewTitle: HCL & Fortune 500 Retail
 description: Gap Inc. Loyalty
-previewDescription: Loyalty Experience
+previewDescription: UX design and Loyalty experimentation across web and app for a global apparel retailer.
 subtitle: Designing and testing loyalty experiences across web and app for one of the world’s largest apparel retailers.
 previewSubtitle:
-year: 2026
+year: Feb 2026 - Present
 tags: Product Design, Loyalty, Experimentation
-image: /images/projects/recent/gap-hcl/gap-hcl-cover.jpg
+image: /images/projects/recent/gap-hcl/gap-hcl-cover-locked.jpg
 headerImage: /images/projects/recent/gap-hcl/gap-hcl-header.jpg
 path: /projects/gap-hcl
 index: -1
 featured: true
 impactTitle: Impact
 impactValue: Increased delivery by 300% from Q1 to Q2.
+isPreviewOnly: true
 ---
 <h2>Intro</h2>
 

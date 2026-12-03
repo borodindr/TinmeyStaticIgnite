@@ -29,7 +29,7 @@ struct HomePage: StaticPage {
     }
 
     var titleText: some HTML {
-        Text("UX Designer")
+        Text("UX DESIGNER")
             .font(.title1)
             .style(.textAlign, "center")
     }
